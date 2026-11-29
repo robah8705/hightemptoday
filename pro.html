@@ -46,6 +46,10 @@ h1 em{font-style:normal;color:var(--accent)}
 .panel .sub{font-size:12.5px;color:var(--muted);line-height:1.55;margin-bottom:10px}
 .pillbtn{font-family:'DM Mono',monospace;font-size:10.5px;letter-spacing:1px;padding:6px 12px;border-radius:999px;border:1px solid var(--border);background:var(--surface2);color:var(--muted);cursor:pointer}
 .stale-note{border:1px solid rgba(255,77,28,.45);background:rgba(255,77,28,.05);border-radius:8px;padding:8px 10px;font-size:12.5px;line-height:1.5;color:var(--text);margin-bottom:10px}
+.biaschip.off{opacity:.45}
+.idx-note{color:var(--accent2)}
+.idx-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;font-family:'DM Mono',monospace;font-size:10.5px;color:var(--muted);letter-spacing:.4px}
+.idx-foot a{color:var(--accent3);text-decoration:none;border-bottom:1px solid rgba(77,166,255,.35);margin-left:auto}
 .pillbtn.on{color:#0a0a0f;background:var(--accent3);border-color:var(--accent3);font-weight:500}
 .chip{display:inline-block;font-family:'DM Mono',monospace;font-size:10.5px;padding:3px 9px;border-radius:20px;letter-spacing:.6px}
 .chip.hot{background:rgba(255,77,28,.14);color:#ff8a66;border:1px solid rgba(255,77,28,.4)}
@@ -188,6 +192,12 @@ h1 sup{font-family:'DM Mono',monospace;font-size:13px;letter-spacing:1px;color:v
     <div class="stat"><div class="k">High so far</div><div class="v" id="stHigh">—</div><div class="s" id="stHighSub">—</div></div>
     <div class="stat"><div class="k">Projected high</div><div class="v" id="stProj">—</div><div class="s" id="stProjSub">—</div></div>
     <div class="stat"><div class="k">Vs NWS forecast</div><div class="v" id="stVs">—</div><div class="s" id="stVsSub">—</div></div>
+  </div>
+
+  <div class="panel" id="indexPanel" style="margin-bottom:12px;display:none">
+    <h2>HighTempToday Index <span class="chip ok" id="idxChip" style="display:none">NORMAL</span> <span class="tag" id="idxTag"></span></h2>
+    <div class="sub" id="idxSub"></div>
+    <div id="idxBody"></div>
   </div>
 
   <div class="panel" style="margin-bottom:12px">
@@ -364,6 +374,8 @@ const TRAPS = {
   KSAN: "Coastal station — marine layer burn-off timing drives the peak.",
   KSFO: "Bay moderation: sea-breeze onset can cap the high within minutes."
 };
+const IDX_REGION = { KMIA: "miami", KDFW: "dfw", KHOU: "houston", KPHL: "phl-delaware-valley", KSEA: "puget-sound", KSFO: "sf-bay", KBOS: "greater-boston", KMSP: "minneapolis-st-paul", KNYC: "nyc", KMDW: "chicago", KLAX: "la-coastal" };
+const IDX_NAME = { miami: "Miami", dfw: "Dallas–Fort Worth", houston: "Houston", "phl-delaware-valley": "Philadelphia–Delaware Valley", "puget-sound": "Puget Sound", "sf-bay": "SF Bay Area", "greater-boston": "Greater Boston", "minneapolis-st-paul": "Minneapolis–St. Paul", nyc: "New York City", chicago: "Chicago", "la-coastal": "LA Coastal" };
 const $ = id => document.getElementById(id);
 const NWSH = { "Accept": "application/geo+json", "User-Agent": "HighTempToday/1.0" };
 let S = null;       // current city state
@@ -557,9 +569,10 @@ async function loadCity(entry) {
   // --- cross-venue board (Polymarket US, verified cities only) ---
   loadDigest();
   const xvP = loadXvenue(entry.stid);
+  const idxP = loadIndex(entry);
 
   if (!NBM) { try { NBM = await jget("nbm-data.json"); S.nbm = NBM.stations[entry.stid]; } catch (e) { } }
-  await Promise.allSettled([obsP, iemP, nwsP, mktP, xvP]);
+  await Promise.allSettled([obsP, iemP, nwsP, mktP, xvP, idxP]);
   render();
   // models may land after first paint
   const iv = setInterval(() => { if (S.modelsDone) { renderModels(); renderHeader(); renderCurve(); renderSpaghetti(); renderDeskCall(); clearInterval(iv); } }, 600);
@@ -595,6 +608,66 @@ async function loadXvenue(stid) {
   } catch (e) {
     sub.textContent = "Cross-venue feed unavailable right now. No stale numbers are shown.";
   }
+}
+
+async function loadIndex(entry) {
+  const region = IDX_REGION[entry.stid];
+  if (!region) { if (S && S.entry.stid === entry.stid) { S.index = null; renderIndex(); } return; }
+  try {
+    const secs = Math.min(86400, Math.max(3600, Math.floor(Date.now() / 1000 - todayStart(entry.tz))));
+    const [day, idx] = await Promise.all([
+      jget(`/.netlify/functions/kalshi-index?city=${region}&mode=day`),
+      jget(`/.netlify/functions/kalshi-index?city=${region}&detailed=1&last_sec=${secs}`)
+    ]);
+    if (!S || S.entry.stid !== entry.stid) return;
+    S.index = { region, day, idx };
+    renderIndex();
+  } catch (e) { if (S && S.entry.stid === entry.stid) { S.index = null; renderIndex(); } }
+}
+
+function renderIndex() {
+  const panel = $("indexPanel"); if (!panel) return;
+  const ix = S && S.index;
+  if (!ix || !ix.day || !ix.day.live || !ix.day.current) { panel.style.display = "none"; return; }
+  const d = ix.day, idx = ix.idx || {}, tz = S.tz, region = ix.region;
+  panel.style.display = "";
+  $("idxTag").textContent = (IDX_NAME[region] || region).toUpperCase() + " REGION";
+  $("idxSub").innerHTML = `Kalshi's blended regional index for the ${IDX_NAME[region] || region} metro — the feed its hourly index markets settle on, updated every minute. <span class="idx-note">This city's daily market settles on the official ${S.entry.stid} CLI print — this blend is not that number.</span>`;
+  const chip = $("idxChip");
+  if (d.stale) {
+    chip.style.display = "none";
+    $("idxBody").innerHTML = `<div class="stale-note" style="margin-bottom:0">Index feed is stale — last update ${Math.max(1, Math.round((d.current.age_sec || 0) / 60))} min ago. Readings held back until it refreshes.</div>`;
+    return;
+  }
+  const cur = d.current;
+  const degraded = cur.status !== "normal";
+  chip.style.display = ""; chip.className = "chip " + (degraded ? "warn" : "ok"); chip.textContent = degraded ? "DEGRADED" : "NORMAL";
+  const cal = idx.calibration || null;
+  const wmap = {};
+  ((cal && cal.stations) || []).forEach(s => { wmap[s.station_id] = s; });
+  const rows = (idx.stations && idx.stations.rows) || [];
+  const chips = rows.map(s => {
+    const w = wmap[s.station_id];
+    const wtxt = w ? ` · ${Math.round(w.weight * 100)}%` : "";
+    const off = s.temp_f == null || s.code === "missing";
+    return `<span class="biaschip${off ? " off" : ""}"><b>${s.station_id.replace(/1M$/, "")}</b> ${off ? "—" : Number(s.temp_f).toFixed(1) + "°"}${wtxt}</span>`;
+  }).join("");
+  let low = null;
+  (idx.series || []).forEach(p => { if (p.v != null && p.s !== "incomplete" && (!low || p.v < low.v)) low = p; });
+  const total = (cal && cal.stations && cal.stations.length) || rows.length || "—";
+  const rowById = {};
+  rows.forEach(s => { rowById[s.station_id] = s; });
+  const missing = ((cal && cal.stations) || []).filter(cs => { const r = rowById[cs.station_id]; return !r || r.temp_f == null || r.code === "missing"; }).map(cs => cs.station_id.replace(/1M$/, ""));
+  const cfg = d.config_version ? ` · config ${d.config_version}` : "";
+  $("idxBody").innerHTML = `
+    <div class="reads" style="margin:0 0 4px">
+      <div class="rd"><div class="k">Index now</div><div class="v">${cur.value.toFixed(2)}°</div><div class="s">as of <b>${fmtT(cur.t / 1000, tz)}</b> local</div></div>
+      <div class="rd"><div class="k">Day high</div><div class="v">${d.day_max ? d.day_max.value.toFixed(2) + "°" : "—"}</div><div class="s">${d.day_max ? `at <b>${fmtT(d.day_max.t / 1000, tz)}</b>` : "no minutes yet"}</div></div>
+      <div class="rd"><div class="k">Day low</div><div class="v">${low ? low.v.toFixed(2) + "°" : "—"}</div><div class="s">${low ? `at <b>${fmtT(low.t / 1000, tz)}</b>` : "no minutes yet"}</div></div>
+      <div class="rd"><div class="k">Stations in</div><div class="v">${cur.contributors == null ? "—" : cur.contributors + " of " + total}</div><div class="s">stations reporting this minute</div></div>
+    </div>
+    <div class="biasrow">${chips}</div>
+    <div class="idx-foot"><span>BLEND ${degraded ? "DEGRADED" : "NORMAL"}${degraded && missing.length ? " — " + missing.join(", ") + " not reporting" : ""}${cfg}</span><a href="index-board.html?city=${region}">Full index board →</a></div>`;
 }
 
 async function loadRevisions(stid, tz, lat, lon) {
@@ -838,7 +911,7 @@ async function watchSubscribe() {
   } catch (e) { st.textContent = "Alerts aren't reachable from here yet."; }
 }
 
-function render() { renderHeader(); renderCurve(); renderClock(); renderSpaghetti(); renderOdds(); renderModels(); renderBias(); renderObs(); renderSolar(); renderReleases(); renderCLI(); renderProfile(); renderForecast(); renderDigest(); renderDeskCall(); const wc = $("watchCityName"); if (wc && S) wc.textContent = S.entry.city; }
+function render() { renderHeader(); renderCurve(); renderClock(); renderSpaghetti(); renderOdds(); renderModels(); renderBias(); renderObs(); renderSolar(); renderReleases(); renderCLI(); renderProfile(); renderForecast(); renderDigest(); renderDeskCall(); renderIndex(); const wc = $("watchCityName"); if (wc && S) wc.textContent = S.entry.city; }
 
 function renderHeader() {
   const tz = S.tz, nowE = Date.now() / 1000;

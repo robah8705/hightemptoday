@@ -340,8 +340,11 @@ nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:
       (d.cities||[]).forEach(function(c){ probe[c.id] = c; if (c.tz) tzOf[c.id] = c.tz; });
       renderTabs();
       if (!active){
-        var first = REGIONS.filter(function(r){ var p=probe[r.id]; return p && p.live && !p.stale; })[0] || REGIONS[0];
-        select(first.id, false);
+        var want = null;
+        try { want = new URLSearchParams(location.search).get("city"); } catch(e){}
+        var chosen = REGIONS.filter(function(r){ return r.id === want; })[0]
+          || REGIONS.filter(function(r){ var p=probe[r.id]; return p && p.live && !p.stale; })[0] || REGIONS[0];
+        select(chosen.id, false);
       }
     }).catch(function(){ if (!active) select(REGIONS[0].id, false); });
   }
