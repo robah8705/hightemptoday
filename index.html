@@ -1118,6 +1118,10 @@
 
   .ticker:hover .ticker-inner { animation-play-state: paused; }
 
+  /* PRO FREE-IN-BETA STRIP (Nov 30, 2026) */
+  .pro-strip { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; background: rgba(0,212,170,.07); border-bottom: 1px solid rgba(0,212,170,.35); padding: 9px 16px; font-family: 'DM Mono', monospace; font-size: 11.5px; letter-spacing: 1.2px; color: #e8e8f0; position: relative; z-index: 5; text-align: center; }
+  .pro-strip a { color: var(--accent3); font-weight: 700; text-decoration: none; }
+
   @keyframes ticker {
     0% { transform: translateX(0); }
     100% { transform: translateX(-50%); }
@@ -1223,6 +1227,9 @@
     <!-- JS populated -->
   </div>
 </div>
+
+<!-- PRO FREE-IN-BETA STRIP (Nov 30, 2026) -->
+<div class="pro-strip"><span>PRO COMMAND CENTER IS FREE WHILE IN BETA — NO SIGNUP JUST TO LOOK AROUND</span><a href="pro.html">Open Pro →</a></div>
 
 <!-- MAIN LAYOUT -->
 <div class="page-wrapper">
@@ -1556,13 +1563,6 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closePrints(
 
 // ── COMING SOON MODAL ──
 const SOON = {
-  pro: {
-    icon: '', title: 'PRO ACCESS', price: 'COMING SOON · NO PRICE SET',
-    headline: 'Still working out the kinks!',
-    body: "Pro isn't for sale yet — honestly, it isn't ready to be. The flagship is a projected daily high for every station — the day's pace, the remaining heating window, each station's own history — and Pro opens only when the projections prove genuinely worth paying for. Want first word when that day comes?",
-    notify: 'mailto:robah8705@gmail.com?subject=HighTempToday%20Pro%20Access%20%E2%80%94%20Notify%20Me&body=Hi%20Robert%2C%0A%0APlease%20notify%20me%20when%20Pro%20Access%20opens.%0A',
-    inside: false
-  },
   playbook: {
     icon: '', title: 'WEATHER BETTING GUIDE', price: 'FREE PDF',
     headline: "It's out — and it's free.",
