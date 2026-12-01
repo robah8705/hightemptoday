@@ -105,6 +105,13 @@ nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:
 .meta-line .who strong{color:var(--accent2)}
 .meta-line .dot{color:var(--accent)}
 .meta-line .lbl{color:rgba(255,255,255,.38)}
+.rule{background:var(--surface2);border:1px solid var(--border);border-left:3px solid var(--accent3);border-radius:8px;padding:13px 16px;margin:16px 0 10px;font-size:14px;line-height:1.65;color:var(--text)}
+.rule b{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--accent3);display:block;margin-bottom:5px}
+.case{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:14px 0 10px}
+.case p{margin-bottom:0}
+.shot{margin:16px 0 14px}
+.shot img{display:block;max-width:100%;margin:0 auto;border-radius:14px;border:1px solid var(--border)}
+.shot figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:8px;line-height:1.5}
 </style></head><body>
 <nav>
   <div class="nav-logo"><img class="nav-mark" src="/favicon.svg" alt="HighTempToday — The Peak"> <span>HIGH</span>TEMP<span style="color:var(--muted)">TODAY</span></div>
@@ -116,10 +123,10 @@ nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:
     <div class="hero-eyebrow">// Money Math — Free Tool</div>
     <h1>WHAT A KALSHI TRADE REALLY COSTS</h1>
     <p class="hero-sub">Three numbers decide whether a Kalshi trade is worth it: the <strong>fee</strong>, the <strong>probability the price is claiming</strong>, and the <strong>break-even your own forecast has to beat</strong> once the fee is in. This calculator does all three, with Kalshi's actual formula — no signup, nothing stored.</p>
-    <div class="meta-line"><span class="who">By <strong>Buzz</strong></span><span class="dot">·</span><span><span class="lbl">PUBLISHED</span> Tuesday, November 10, 2026</span><span class="dot">·</span><span><span class="lbl">UPDATED</span> November 19, 2026</span><span class="dot">·</span><span>9 MIN READ</span></div>
+    <div class="meta-line"><span class="who">By <strong>Buzz</strong></span><span class="dot">·</span><span><span class="lbl">PUBLISHED</span> Tuesday, November 10, 2026</span><span class="dot">·</span><span><span class="lbl">UPDATED</span> December 1, 2026</span><span class="dot">·</span><span>12 MIN READ</span></div>
   </div>
   <div class="g-toc">
-    <a href="#calc">THE CALCULATOR</a><a href="#s1">1 · THE FORMULA</a><a href="#s2">2 · FEE TABLE</a><a href="#s3">3 · IMPLIED PROBABILITY</a><a href="#s4">4 · THE EV CHECK</a><a href="#faq">5 · QUESTIONS</a>
+    <a href="#calc">THE CALCULATOR</a><a href="#s1">1 · THE FORMULA</a><a href="#s2">2 · FEE TABLE</a><a href="#s3">3 · SMALL ORDERS</a><a href="#s4">4 · IMPLIED PROBABILITY</a><a href="#s5">5 · THE EV CHECK</a><a href="#s6">6 · PAY AGAIN WHEN YOU SELL</a><a href="#s7">7 · HOW TO PAY LESS</a><a href="#faq">8 · QUESTIONS</a>
   </div>
 
   <div class="keybox">
@@ -127,7 +134,7 @@ nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:
     <ul>
       <li><strong>The taker fee peaks at a 50¢ price: 1.75¢ per contract.</strong> It shrinks toward the extremes — a 5¢ or 95¢ contract costs a fraction of a cent in formula terms — because the fee is charged on <em>expected</em> earnings, not on the stake.</li>
       <li><strong>The price is the market's probability claim; your break-even is higher.</strong> A 37¢ contract breaks even at 37% <em>before</em> fees — and at 38.7% after them, on a 20-contract order. The fee moves the goalposts, not the price.</li>
-      <li><strong>Maker orders on weather markets currently pay nothing.</strong> Kalshi charges maker fees only on the series on its maker-fee list, at a quarter of the taker rate (0.0175 instead of 0.07), and its daily temperature markets aren't on that list. A real resting order on a Denver daily-high market on Nov 19, 2026 shows a $0.00 fee. The calculator's Maker option shows the 0.0175 rate for the series that do charge it. More in <a href="kalshi-fees-explained.html">Kalshi fees explained</a>.</li>
+      <li><strong>Maker orders on weather markets currently pay nothing.</strong> Kalshi charges maker fees only on the series on its maker-fee list, at a quarter of the taker rate (0.0175 instead of 0.07), and its daily temperature markets aren't on that list. A real resting order on a Denver daily-high market on Nov 19, 2026 shows a $0.00 fee. The calculator's Maker option shows the 0.0175 rate for the series that do charge it.</li>
       <li><strong>There is no settlement fee and no membership fee.</strong> The trading fee on entry is the whole toll for a buy-and-hold-to-settlement trade.</li>
       <li><strong>Kalshi rounds the fee up</strong> so your fee plus position cost lands on a whole cent. On a single contract, that rounding <em>is</em> most of the fee.</li>
     </ul>
@@ -188,6 +195,10 @@ nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:
       <li><strong>Round up</strong> means the fee is rounded up until fee + position cost lands on a whole cent. On multi-contract orders the formula dominates; on a single contract, the round-up usually sets the fee: 1¢ at most prices, 2¢ in the 20¢–80¢ band.</li>
       <li><strong>Some series carry their own fee multiplier</strong> (a few pay none). Kalshi's daily temperature markets are not on that exception list — the general formula above is the one that applies to weather trades. The full schedule, including every exception, is on <a href="https://kalshi.com/fee-schedule" rel="noopener">Kalshi's fee schedule page</a>.</li>
     </ul>
+    <figure class="shot">
+      <img src="kalshi-order-history-denver.webp" width="1249" height="577" alt="Kalshi order history for a Denver 56° to 57° trade on Nov 19, 2026: a 14-contract maker buy with a $0.00 fee and four taker orders paying 1 to 6 cents" loading="lazy">
+      <figcaption>A real Denver order history, Nov 19, 2026. The 14-contract buy at 13¢ rested on the book and filled later as a maker: fee $0.00. Each order that filled immediately paid a taker fee of 1 to 6 cents.</figcaption>
+    </figure>
     <p>The worked example at the top, by hand: 0.07 × 20 contracts × 0.37 × 0.63 = $0.3263…, which rounds up to a <strong>$0.33 fee</strong>. Position cost $7.40, total $7.73, and $7.73 spread over 20 contracts means each contract must pay off at least 38.65% of the time just to break even. That's the whole tool — everything else on this page is those three moves explained.</p>
   </div>
 
@@ -219,6 +230,14 @@ nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:
 
   <div class="gsec" id="s3">
     <div class="gnum">03</div>
+    <h2>WHY SMALL ORDERS PAY MORE</h2>
+    <p><strong>Because the round-up happens on every order, a tiny order can pay a fee much bigger than the formula suggests.</strong> One contract at 10¢ has a raw fee of 0.63¢. It rounds up to a full cent, which is 10% of the 10¢ you paid. A hundred contracts at the same price pay $0.63, or 0.63¢ each.</p>
+    <p>For beginners trading a few contracts at a time, that rounding is often most of the fee. It's one reason to place one considered order instead of five nervous little ones.</p>
+    <div class="rule"><b>THE RULE</b>On small orders, the rounding is the fee. Fewer, deliberate orders cost less than many tiny ones.</div>
+  </div>
+
+  <div class="gsec" id="s4">
+    <div class="gnum">04</div>
     <h2>IMPLIED PROBABILITY: WHAT THE PRICE IS CLAIMING</h2>
     <p><strong>A contract's price in cents is the market's probability claim in percent: 37¢ means "about 37%."</strong> That's the whole conversion, and the calculator's first output is just your price read back as a belief. Two honest caveats keep that number from lying to you:</p>
     <ul>
@@ -228,16 +247,37 @@ nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:
     <p>And once the fee is in, the market's claim isn't your hurdle anyway — your break-even is. A 37¢ buy doesn't need the event to be a 37% shot; with fees, on a small order, it needs to be a 39%-ish shot. Traders who skip that step systematically overrate every position they hold by a point or two — which compounds exactly the way you'd expect.</p>
   </div>
 
-  <div class="gsec" id="s4">
-    <div class="gnum">04</div>
+  <div class="gsec" id="s5">
+    <div class="gnum">05</div>
     <h2>THE EV CHECK, DONE HONESTLY</h2>
     <p><strong>Expected value asks one question: if your probability estimate is right, does this trade make money over many repetitions?</strong> The math is (your chance × $1 payout) minus your full cost including the fee. Positive means the price is cheaper than your belief; negative means you're paying more than your own forecast says the contract is worth.</p>
     <p>Now the part most EV calculators leave out: <strong>the output is only as good as the probability you type in.</strong> Type in a wish and the tool will happily bless it. Our desk grades its own probability calls against the official settlement prints every morning — the same record published in <a href="blog.html">the journal</a> — and the standing lesson of that record is humbling: the market's price is usually close, the favorite is usually priced about right, and a claimed 8-point edge is more often a modeling error than a discovery. Use the EV check as a <em>discipline</em>, not a permission slip: it will reliably stop the trades where you can't even state a probability that beats the break-even — and it will faithfully green-light a bad forecast. The estimate is the trade. The calculator just does its arithmetic.</p>
     <p>One more boundary: this tool prices a <strong>buy-and-hold-to-settlement</strong> trade. If you sell before settlement, that's a second trade with its own fee, and this math no longer describes your position. And none of it settles anything — for what actually pays you, read <a href="settlement.html">how these markets settle</a>.</p>
   </div>
 
+  <div class="gsec" id="s6">
+    <div class="gnum">06</div>
+    <h2>YOU PAY AGAIN WHEN YOU SELL</h2>
+    <p><strong>The fee is charged on every trade, buying or selling. Hold to settlement and you pay once; sell early and you pay twice.</strong></p>
+    <div class="case"><b class="tag">THE SAME DENVER TRADE · NOV 19, 2026 · REAL MONEY</b><p>Five orders on one bracket: two buys and three sells, about $1.96 in. The fees across those five orders came to 13 cents, while the trade itself finished down 7 cents. On a small position, trading in and out cost more in fees than the trade lost.</p></div>
+    <p>There's a second, quieter cost: the spread. Buying at the ask and selling at the bid means paying the gap between them on top of the fees. On a thin ladder, that gap can be bigger than the fee.</p>
+  </div>
+
+  <div class="gsec" id="s7">
+    <div class="gnum">07</div>
+    <h2>HOW TO PAY LESS</h2>
+    <ul>
+      <li><strong>Rest limit orders</strong> when you're not in a hurry. On weather markets they currently pay no fee.</li>
+      <li><strong>Place fewer, larger orders</strong> instead of many one-contract clicks, so the round-up doesn't eat you alive.</li>
+      <li><strong>Decide your exit before you enter.</strong> Every early sale is another fee and another spread.</li>
+      <li><strong>Mind the middle.</strong> Brackets near 50¢ carry the highest fee per contract.</li>
+      <li><strong>Check your order history.</strong> The "Fees" column is the truth about what you've paid.</li>
+    </ul>
+    <p>New to placing orders at all? Our <a href="how-to-trade-kalshi-weather.html">step-by-step guide to trading Kalshi weather markets</a> walks through the order screen.</p>
+  </div>
+
   <div class="gsec" id="faq">
-    <div class="gnum">05</div>
+    <div class="gnum">08</div>
     <h2>QUESTIONS TRADERS ASK ABOUT KALSHI FEES</h2>
     <p><strong>How much are Kalshi's trading fees?</strong><br>For most markets, the taker fee is 7% of the contract's expected earnings: 0.07 × contracts × price × (1 − price), rounded up to the whole cent. It peaks at 1.75¢ per contract at a 50¢ price and falls toward the extremes — $0.34 total on 100 contracts at 5¢, $1.75 on 100 at 50¢. On weather markets, resting maker orders currently pay no fee. A small number of series carry their own multiplier; Kalshi's daily temperature markets use the general taker schedule.</p>
     <p><strong>Is there a settlement fee on Kalshi?</strong><br>No. There is no settlement fee and no membership fee. For a buy-and-hold trade, the trading fee charged when your order fills is the only exchange fee.</p>
@@ -255,7 +295,7 @@ nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:
   <p class="disclaimer">Education only — not financial advice. Trading on Kalshi involves risk, including the loss of your stake. This calculator uses Kalshi's general fee schedule; some series carry different multipliers, and the fee shown in your order preview is the one that governs your trade.</p>
 </div>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Kalshi Fee Calculator — Trading Fees, Implied Probability & EV Check","author":{"@type":"Person","name":"Buzz","description":"Trades Kalshi daily-high temperature markets under the name Buzz in Kalshi's chat rooms; runs HighTempToday."},"publisher":{"@type":"Organization","name":"HighTempToday"},"datePublished":"2026-11-10","dateModified":"2026-11-19","mainEntityOfPage":"https://hightemptoday.com/fees.html"}
+{"@context":"https://schema.org","@type":"Article","headline":"Kalshi Fee Calculator — Trading Fees, Implied Probability & EV Check","author":{"@type":"Person","name":"Buzz","description":"Trades Kalshi daily-high temperature markets under the name Buzz in Kalshi's chat rooms; runs HighTempToday."},"publisher":{"@type":"Organization","name":"HighTempToday"},"datePublished":"2026-11-10","dateModified":"2026-12-01","mainEntityOfPage":"https://hightemptoday.com/fees.html"}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
