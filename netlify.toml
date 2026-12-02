@@ -1,11 +1,22 @@
 # HighTempToday — Netlify config.
-# This file exists to declare ONE thing: the watch-watcher schedule
-# (Watchlist + Alerts, WATCHLIST-ALERTS-SCOPE-v1.md). Build/publish and
-# function settings intentionally stay in the Netlify dashboard; keys
-# absent here fall back to those settings.
+# This file declares the scheduled functions below, plus ONE build rule:
+# the Trader Board build-ignore (Dec 2, 2026). Everything else about
+# build/publish stays in the Netlify dashboard; keys absent here fall
+# back to those settings.
 #
 # Cron is UTC: 14:00–02:00 UTC ≈ 10 AM–9 PM ET (EDT) / 9 AM–9 PM ET (EST).
 # The shoulder hour is harmless — every trigger is state-deduped.
+
+# Trader Board cost fix (Dec 2, 2026): the refresh cron pushes a commit
+# that changes ONLY trader-data.json every 30 min. Each production deploy
+# costs 15 Netlify credits, so those data commits must NOT deploy — the
+# board reads trader-data.json live from GitHub raw instead. The command
+# below exits 0 (skip the build) when the commit's diff, excluding
+# trader-data.json, is empty; any real site change exits 1 and deploys.
+# If $CACHED_COMMIT_REF is unset the diff errors -> nonzero -> build runs
+# (the safe direction).
+[build]
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)trader-data.json'"
 
 [functions."watch-watcher"]
   schedule = "*/5 14-23,0-2 * * *"

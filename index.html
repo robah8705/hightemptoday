@@ -2713,7 +2713,10 @@ function igFollow(){ igClick('popup'); try{ localStorage.setItem('htt_ig_state',
     $("tbFoot").textContent = `${TB.roster_tracked} public traders tracked · most top Climate traders keep positions private · Snapshot ${d.toLocaleString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" })} ET`;
   }
   renderTabs();
-  fetch("trader-data.json", { cache: "no-cache" }).then(r => r.json()).then(j => { TB = j; renderCity(); })
+  fetch("https://raw.githubusercontent.com/robah8705/hightemptoday/main/trader-data.json", { cache: "no-cache" })
+    .then(r => { if (!r.ok) throw new Error("raw fetch " + r.status); return r.json(); })
+    .catch(() => fetch("trader-data.json", { cache: "no-cache" }).then(r => r.json()))
+    .then(j => { TB = j; renderCity(); })
     .catch(() => { $("tbBody").innerHTML = `<div class="tb-empty">The board is between snapshots — check back in a few minutes.</div>`; });
 })();
 </script>
