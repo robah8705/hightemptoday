@@ -1161,6 +1161,41 @@
   @media (max-width: 500px) {
     .city-grid { grid-template-columns: 1fr 1fr; }
   }
+
+  /* ===== TRADER BOARD (Consensus Rings) ===== */
+  .tb-board { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin-bottom: 22px; }
+  .tb-title { font-family: 'DM Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: .22em; color: var(--text); }
+  .tb-sub { font-size: 14px; color: #8e8ea3; margin-top: 6px; }
+  .tb-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 16px 0 18px; }
+  .tb-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tb-tab { font: inherit; font-size: 14px; padding: 9px 14px; border-radius: 8px; background: var(--surface2); border: 1px solid var(--border); color: #8e8ea3; cursor: pointer; }
+  .tb-tab.on { background: #1a120f; border-color: var(--accent); color: var(--accent2); }
+  .tb-legend { display: flex; gap: 14px; font-family: 'DM Mono', monospace; font-size: 12px; color: #8e8ea3; align-items: center; }
+  .tb-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+  .tb-day { margin-bottom: 20px; }
+  .tb-day:last-child { margin-bottom: 0; }
+  .tb-dayhead { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+  .tb-daytitle { font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: .16em; color: var(--accent2); }
+  .tb-daysum { font-family: 'DM Mono', monospace; font-size: 12px; color: #8e8ea3; }
+  .tb-stack { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: var(--border); gap: 2px; margin-bottom: 10px; }
+  .tb-tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+  .tb-tile { background: var(--surface2); border: 1px solid var(--border); border-radius: 12px; padding: 14px 10px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .tb-tile.cons { border-color: var(--accent2); }
+  .tb-ring { position: relative; width: 96px; height: 96px; flex: none; }
+  .tb-ring svg { transform: rotate(-90deg); }
+  .tb-ringmid { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .tb-total { font-family: 'Bebas Neue', sans-serif; font-size: 30px; line-height: 1; }
+  .tb-pct { font-family: 'DM Mono', monospace; font-size: 10px; color: #8e8ea3; }
+  .tb-blab { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+  .tb-blab i { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+  .tb-lines { display: flex; flex-direction: column; gap: 3px; width: 100%; }
+  .tb-line { display: flex; justify-content: space-between; font-family: 'DM Mono', monospace; font-size: 11px; }
+  .tb-who { color: #c9c9d6; }
+  .tb-none { text-align: center; font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); }
+  .tb-pill { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .08em; color: #0a0a0f; background: var(--accent2); padding: 3px 8px; border-radius: 20px; }
+  .tb-foot { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 13px; color: #8e8ea3; }
+  .tb-loading, .tb-empty { color: #8e8ea3; font-size: 14px; padding: 8px 0; }
+  @media (max-width: 760px) { .tb-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tb-board { padding: 16px; } }
 </style>
 </head>
 <body>
@@ -1344,6 +1379,18 @@
         <div class="js-hook">HighTempToday is becoming the go-to source for weather markets — the home base for weather traders. Why we’re making the pivot, what’s coming, and a call for guest pickers in every city.</div>
       </div>
       <a class="js-btn" href="blog-pivot.html" onclick="journalClick('dashboard_strip','pivot')">Read the post →</a>
+    </div>
+
+    <!-- TRADER BOARD -->
+    <div class="tb-board" id="traderBoard">
+      <div class="tb-title">TRADER BOARD</div>
+      <div class="tb-sub">What the tracked roster holds in this city — public Kalshi profiles only.</div>
+      <div class="tb-row">
+        <div class="tb-tabs" id="tbTabs"></div>
+        <div class="tb-legend"><span><i style="background:var(--accent3)"></i>YES</span><span><i style="background:var(--accent)"></i>NO</span><span>ring = share of the day's roster contracts</span></div>
+      </div>
+      <div id="tbBody"><div class="tb-loading">Loading the board…</div></div>
+      <div class="tb-foot" id="tbFoot"></div>
     </div>
 
     <!-- CARDS CONTROLS (Nov 23) -->
@@ -2601,6 +2648,74 @@ function igFollow(){ igClick('popup'); try{ localStorage.setItem('htt_ig_state',
   else renderButtons();
 })();
 
+</script>
+
+<script>
+/* ===== TRADER BOARD ===== */
+(function () {
+  const TABS = [["KXHIGHDEN", "Denver"], ["KXHIGHMIA", "Miami"], ["KXHIGHPHIL", "Philadelphia"], ["KXHIGHTSDF", "Louisville"]];
+  const PAL = ["#4da6ff", "#86b6e0", "#c4b48f", "#ffb340", "#ff8030", "#ff4d1c"];
+  const CIRC = 2 * Math.PI * 40;
+  let TB = null, cur = "KXHIGHMIA";
+  const $ = (id) => document.getElementById(id);
+  const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  function shortLab(l) {
+    let m = l.match(/^(\d+)° or below$/); if (m) return "≤" + m[1] + "°";
+    m = l.match(/^(\d+)° or above$/); if (m) return m[1] + "°+";
+    m = l.match(/^(\d+)° to (\d+)°$/); if (m) return m[1] + "–" + m[2] + "°";
+    return l;
+  }
+  function shortName(n) { return n.length > 9 ? n.slice(0, 8) + "…" : n; }
+  function pal(i, n) { return PAL[n <= 1 ? 0 : Math.round(i / (n - 1) * (PAL.length - 1))]; }
+  function renderTabs() {
+    $("tbTabs").innerHTML = TABS.map(([k, name]) =>
+      `<button class="tb-tab${k === cur ? " on" : ""}" data-tb="${k}">${name}</button>`).join("");
+    document.querySelectorAll("#tbTabs .tb-tab").forEach(b => b.onclick = () => { cur = b.dataset.tb; renderTabs(); renderCity(); });
+  }
+  function renderCity() {
+    const body = $("tbBody");
+    const c = TB && TB.cities[cur];
+    if (!c) { body.innerHTML = `<div class="tb-empty">The board is between snapshots — check back in a few minutes.</div>`; return; }
+    const cityTot = c.events.reduce((a, e) => a + e.brackets.reduce((x, b) => x + b.holders.reduce((y, h) => y + h.contracts, 0), 0), 0);
+    if (!cityTot) { body.innerHTML = `<div class="tb-empty">No roster positions in this city right now.</div>`; return; }
+    body.innerHTML = c.events.map(ev => {
+      const tot = ev.brackets.reduce((a, b) => a + b.holders.reduce((x, h) => x + h.contracts, 0), 0);
+      const traders = new Set(); ev.brackets.forEach(b => b.holders.forEach(h => traders.add(h.trader)));
+      const code = ev.event.split("-")[0].replace("KXHIGH", "");
+      const dl = ev.when === "today" ? "TODAY · LIVE SLATE" : ev.when === "tomorrow" ? "TOMORROW · EARLY BOOK"
+        : new Date(ev.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }).toUpperCase() + " · AWAITING SETTLEMENT";
+      const stack = ev.brackets.map((b, i) => {
+        const sh = b.holders.reduce((x, h) => x + h.contracts, 0);
+        return sh ? `<span style="height:100%;width:${(sh / tot * 100).toFixed(2)}%;min-width:3px;background:${pal(i, ev.brackets.length)}"></span>` : "";
+      }).join("");
+      const tiles = ev.brackets.map((b, i) => {
+        const y = b.holders.filter(h => h.side === "YES").reduce((x, h) => x + h.contracts, 0);
+        const n = b.holders.filter(h => h.side === "NO").reduce((x, h) => x + h.contracts, 0);
+        const yl = y ? Math.max(0.5, CIRC * y / tot) : 0, nl = n ? Math.max(0.5, CIRC * n / tot) : 0;
+        const share = tot ? Math.round((y + n) / tot * 100) : 0;
+        const cons = b.holders.length > 1 && (y === 0 || n === 0);
+        const lines = b.holders.length ? b.holders.map(h =>
+          `<div class="tb-line"><span class="tb-who">${esc(shortName(h.trader))}</span><span style="color:${h.side === "YES" ? "#00d4aa" : "#ff8a6a"}">${h.side} ${h.contracts}</span></div>`).join("")
+          : `<div class="tb-none">no roster positions</div>`;
+        const pill = cons ? `<span class="tb-pill">ALL ${b.holders.length} ON ${y === 0 ? "NO" : "YES"}</span>` : "";
+        return `<div class="tb-tile${cons ? " cons" : ""}">
+          <div class="tb-ring"><svg viewBox="0 0 100 100" width="96" height="96">
+            <circle cx="50" cy="50" r="40" fill="none" stroke="#23232f" stroke-width="10"></circle>
+            <circle cx="50" cy="50" r="40" fill="none" stroke="#00d4aa" stroke-width="10" stroke-linecap="round" stroke-dasharray="${yl.toFixed(1)} ${CIRC.toFixed(1)}" opacity="${y ? 1 : 0}"></circle>
+            <circle cx="50" cy="50" r="40" fill="none" stroke="#ff4d1c" stroke-width="10" stroke-linecap="round" stroke-dasharray="${nl.toFixed(1)} ${CIRC.toFixed(1)}" stroke-dashoffset="${(-yl).toFixed(1)}" opacity="${n ? 1 : 0}"></circle></svg>
+            <div class="tb-ringmid"><div class="tb-total">${b.holders.length ? (y + n) : "—"}</div><div class="tb-pct">${b.holders.length ? (share < 1 ? "<1% of day" : share + "% of day") : ""}</div></div></div>
+          <div class="tb-blab"><i style="background:${pal(i, ev.brackets.length)}"></i>${esc(shortLab(b.label))}</div>
+          <div class="tb-lines">${lines}</div>${pill}</div>`;
+      }).join("");
+      return `<div class="tb-day"><div class="tb-dayhead"><div class="tb-daytitle">${code} — ${dl}</div><div class="tb-daysum">${tot} contracts · ${traders.size} trader${traders.size === 1 ? "" : "s"}</div></div><div class="tb-stack">${stack}</div><div class="tb-tiles">${tiles}</div></div>`;
+    }).join("");
+    const d = new Date(TB.generated_at);
+    $("tbFoot").textContent = `${TB.roster_tracked} public traders tracked · most top Climate traders keep positions private · Snapshot ${d.toLocaleString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" })} ET`;
+  }
+  renderTabs();
+  fetch("trader-data.json", { cache: "no-cache" }).then(r => r.json()).then(j => { TB = j; renderCity(); })
+    .catch(() => { $("tbBody").innerHTML = `<div class="tb-empty">The board is between snapshots — check back in a few minutes.</div>`; });
+})();
 </script>
 </body>
 </html>
