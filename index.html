@@ -2653,7 +2653,7 @@ function igFollow(){ igClick('popup'); try{ localStorage.setItem('htt_ig_state',
 <script>
 /* ===== TRADER BOARD ===== */
 (function () {
-  const TABS = [["KXHIGHDEN", "Denver"], ["KXHIGHMIA", "Miami"], ["KXHIGHPHIL", "Philadelphia"], ["KXHIGHTSDF", "Louisville"]];
+  const TABS = [["KXHIGHNY", "New York"], ["KXHIGHMIA", "Miami"], ["KXHIGHLAX", "Los Angeles"], ["KXHIGHTPHX", "Phoenix"], ["KXHIGHCHI", "Chicago"], ["KXHIGHPHIL", "Philadelphia"], ["KXHIGHDEN", "Denver"], ["KXHIGHTSDF", "Louisville"]];
   const PAL = ["#4da6ff", "#86b6e0", "#c4b48f", "#ffb340", "#ff8030", "#ff4d1c"];
   const CIRC = 2 * Math.PI * 40;
   let TB = null, cur = "KXHIGHMIA";
@@ -2675,7 +2675,7 @@ function igFollow(){ igClick('popup'); try{ localStorage.setItem('htt_ig_state',
   function renderCity() {
     const body = $("tbBody");
     const c = TB && TB.cities[cur];
-    if (!c) { body.innerHTML = `<div class="tb-empty">The board is between snapshots — check back in a few minutes.</div>`; return; }
+    if (!c) { body.innerHTML = `<div class="tb-empty">No roster positions in this city right now.</div>`; return; }
     const cityTot = c.events.reduce((a, e) => a + e.brackets.reduce((x, b) => x + b.holders.reduce((y, h) => y + h.contracts, 0), 0), 0);
     if (!cityTot) { body.innerHTML = `<div class="tb-empty">No roster positions in this city right now.</div>`; return; }
     body.innerHTML = c.events.map(ev => {
