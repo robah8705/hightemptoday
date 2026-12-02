@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:19:04.248419-05:00",
+ "generated_at": "2026-12-02T18:48:55.074496-05:00",
  "roster_tracked": 12,
  "traders": {
   "tempChecker73": {
@@ -72,7 +72,7 @@
         {
          "trader": "mpgent",
          "side": "NO",
-         "contracts": 3
+         "contracts": 2
         }
        ]
       },
@@ -247,7 +247,7 @@
         {
          "trader": "mpgent",
          "side": "YES",
-         "contracts": 1
+         "contracts": 2
         }
        ]
       },
@@ -731,7 +731,7 @@
         {
          "trader": "deadprogrammer",
          "side": "YES",
-         "contracts": 52
+         "contracts": 62
         }
        ]
       },
