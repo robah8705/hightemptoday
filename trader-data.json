@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:48:54.877342-05:00",
+ "generated_at": "2026-12-02T17:19:01.770213-05:00",
  "roster_tracked": 12,
  "traders": {
   "tempChecker73": {
@@ -63,13 +63,7 @@
       {
        "market": "KXHIGHNY-26DEC03-T54",
        "label": "53\u00b0 or below",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 40
-        }
-       ]
+       "holders": []
       },
       {
        "market": "KXHIGHNY-26DEC03-B54.5",
@@ -711,7 +705,7 @@
         {
          "trader": "mpgent",
          "side": "NO",
-         "contracts": 1
+         "contracts": 2
         }
        ]
       },
@@ -1134,7 +1128,13 @@
       {
        "market": "KXHIGHAUS-26DEC02-B79.5",
        "label": "79\u00b0 to 80\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 130
+        }
+       ]
       },
       {
        "market": "KXHIGHAUS-26DEC02-B81.5",
@@ -1509,7 +1509,7 @@
         {
          "trader": "deadprogrammer",
          "side": "YES",
-         "contracts": 26
+         "contracts": 34
         }
        ]
       },
@@ -1655,6 +1655,49 @@
   "KXHIGHTDAL": {
    "city": "Dallas",
    "events": [
+    {
+     "event": "KXHIGHTDAL-26DEC03",
+     "date": "2026-12-03",
+     "when": "tomorrow",
+     "brackets": [
+      {
+       "market": "KXHIGHTDAL-26DEC03-T71",
+       "label": "70\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTDAL-26DEC03-B71.5",
+       "label": "71\u00b0 to 72\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTDAL-26DEC03-B73.5",
+       "label": "73\u00b0 to 74\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTDAL-26DEC03-B75.5",
+       "label": "75\u00b0 to 76\u00b0",
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 130
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHTDAL-26DEC03-B77.5",
+       "label": "77\u00b0 to 78\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTDAL-26DEC03-T78",
+       "label": "79\u00b0 or above",
+       "holders": []
+      }
+     ]
+    },
     {
      "event": "KXHIGHTDAL-26DEC02",
      "date": "2026-12-02",
