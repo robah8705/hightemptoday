@@ -518,6 +518,15 @@
     border-radius: 4px;
   }
 
+  .city-stid {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+    opacity: 0.75;
+    margin-left: 6px;
+    letter-spacing: 0.5px;
+  }
+
   .city-temp {
     font-family: 'Bebas Neue', sans-serif;
     font-size: 48px;
@@ -1351,23 +1360,23 @@
     <div class="stats-bar">
       <div class="stat-cell">
         <div class="stat-label">Hottest City</div>
-        <div class="stat-value" style="color:var(--hot)">104°</div>
-        <div class="stat-sub">Phoenix, AZ</div>
+        <div class="stat-value" style="color:var(--hot)">—</div>
+        <div class="stat-sub">Loading…</div>
       </div>
       <div class="stat-cell">
         <div class="stat-label">Coldest City</div>
-        <div class="stat-value" style="color:var(--cold)">28°</div>
-        <div class="stat-sub">Minneapolis, MN</div>
+        <div class="stat-value" style="color:var(--cold)">—</div>
+        <div class="stat-sub">Loading…</div>
       </div>
       <div class="stat-cell">
         <div class="stat-label">Avg National</div>
-        <div class="stat-value" style="color:var(--warm)">67°</div>
-        <div class="stat-sub">+3° vs yesterday</div>
+        <div class="stat-value" style="color:var(--warm)">—</div>
+        <div class="stat-sub">Loading…</div>
       </div>
       <div class="stat-cell">
         <div class="stat-label">Cities Tracked</div>
-        <div class="stat-value">38</div>
-        <div class="stat-sub">Updated 3:47 PM ET</div>
+        <div class="stat-value">—</div>
+        <div class="stat-sub">Loading...</div>
       </div>
     </div>
 
@@ -1881,10 +1890,11 @@ function renderCities(filter = 'all') {
     const delay = (i * 40) + 'ms';
     const ago = timeAgo(c.observed_at);
     const agoStyle = timeAgoClass(c.observed_at);
+    const obsT = c.observed_at ? new Date(c.observed_at).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) : '';
     return `
       <div class="city-card" data-heat="${heat}" style="animation-delay:${delay}" onclick="openPrints('${c.stid}', '${c.city}')" title="See the official NWS prints for ${c.stid}">
         <div class="city-name">
-          ${c.city}
+          <span>${c.city}<span class="city-stid">${c.stid}</span></span>
           <span class="city-state">${c.state}</span>
         </div>
         <div class="city-temp" style="color:${color}">
@@ -1893,7 +1903,7 @@ function renderCities(filter = 'all') {
         <div class="temp-bar" style="background: linear-gradient(90deg, ${color}, transparent); width:${barW}%"></div>
         <div class="city-meta">
           <span class="heat-badge ${heat}">${heat.toUpperCase()}</span>
-          <span ${agoStyle}>⏱ ${ago}</span>
+          <span ${agoStyle}>⏱ ${ago}${obsT ? ` · ${obsT} ET` : ''}</span>
         </div>
         <div class="hs-strip" data-hstrip="${c.stid}"></div>
         <div class="city-prints">OFFICIAL PRINTS · NWS ↗</div>
