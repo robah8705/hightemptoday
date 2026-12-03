@@ -567,11 +567,31 @@ async function loadCity(entry) {
 
   // --- Kalshi market for this city (today) ---
   const mktP = (async () => {
+    const pick = (mk) => {
+      const c = ((mk && mk.cities) || []).find(x => x.series === entry.series);
+      return c ? (c.days || []).find(d => d.day === "today") || (c.days || [])[0] : null;
+    };
     try {
       if (!MARKETS) MARKETS = await jget("/.netlify/functions/markets");
-      const c = (MARKETS.cities || []).find(x => x.series === entry.series);
-      S.market = c ? (c.days || []).find(d => d.day === "today") || (c.days || [])[0] : null;
+      S.market = pick(MARKETS);
     } catch (e) { S.market = null; }
+    // Auto-retry (Dec 3, 2026): a partial all-cities pull — from the live
+    // function, or from a bundle snapshot of one — leaves this city with no
+    // brackets and its odds panel blank for the whole session (a hard
+    // refresh was the only cure). Retry once after a short pause, going
+    // straight to the live function: _origFetch skips the bundle
+    // interceptor and no-store skips the browser cache.
+    if (!S.market || !S.market.brackets || !S.market.brackets.length) {
+      try {
+        await new Promise(r => setTimeout(r, 2500));
+        const r = await _origFetch("/.netlify/functions/markets", { cache: "no-store" });
+        if (r.ok) {
+          const fresh = await r.json();
+          if ((fresh.cities || []).length >= ((MARKETS && MARKETS.cities) || []).length) MARKETS = fresh;
+          S.market = pick(MARKETS) || S.market;
+        }
+      } catch (e) { /* keep the blank state; a reload retries */ }
+    }
   })();
 
   // --- cross-venue board (Polymarket US, verified cities only) ---
