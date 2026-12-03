@@ -789,6 +789,856 @@
      }
     }
    }
+  },
+  "midday": {
+   "generated_at": "2026-12-03T16:38:14.717918+00:00",
+   "cities": {
+    "KPHX": {
+     "city": "Phoenix",
+     "headline": "Phoenix: 57\u00b0 in the books, models point to 64\u00b0",
+     "changed": "The morning NBM midpoint was 66\u00b0; the live model consensus now sits at 64\u00b0 (-1.7\u00b0). The market's favorite (67\u00b0 to 68\u00b0) has moved +6\u00a2 on the day to 58\u00a2.",
+     "left": "High so far: 57.2\u00b0, set at 8:55 AM local. Consensus still projects 64\u00b0 \u2014 about 7\u00b0 of climb left on the table, with model peaks clustering around 3 PM. Model spread right now: 1.8\u00b0 \u2014 the models agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KPHX \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 67\u00b0 to 68\u00b0 at 58\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 64.6,
+       "ECMWF": 62.8,
+       "ICON": 64.1,
+       "HRRR": 64.6
+      },
+      "consensus": 64.35,
+      "spread": 1.7999999999999972,
+      "high_so_far": 57.2,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "ECMWF",
+        "old": 62.9,
+        "new": 62.8,
+        "d": -0.1
+       }
+      ],
+      "nbm_p50": 66
+     }
+    },
+    "KLAS": {
+     "city": "Las Vegas",
+     "headline": "Las Vegas: 52\u00b0 in the books, models point to 62\u00b0",
+     "changed": "GFS moved the most since yesterday's run: 59\u00b0 \u2192 62\u00b0 (+2.7\u00b0). The morning NBM midpoint was 60\u00b0; the live model consensus now sits at 62\u00b0 (+1.8\u00b0). The market's favorite (60\u00b0 to 61\u00b0) has moved +14\u00a2 on the day to 50\u00a2.",
+     "left": "High so far: 51.8\u00b0, set at 12:00 AM local. Consensus still projects 62\u00b0 \u2014 about 10\u00b0 of climb left on the table, with model peaks clustering around 2 PM. Model spread right now: 0.5\u00b0 \u2014 the models agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KLAS \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 60\u00b0 to 61\u00b0 at 50\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 61.8,
+       "ECMWF": 61.4,
+       "ICON": 61.9,
+       "HRRR": 61.8
+      },
+      "consensus": 61.8,
+      "spread": 0.5,
+      "high_so_far": 51.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 59.1,
+        "new": 61.8,
+        "d": 2.7
+       },
+       {
+        "model": "ECMWF",
+        "old": 60.2,
+        "new": 61.4,
+        "d": 1.2
+       },
+       {
+        "model": "ICON",
+        "old": 61.1,
+        "new": 62.2,
+        "d": 1.1
+       }
+      ],
+      "nbm_p50": 60
+     }
+    },
+    "KDFW": {
+     "city": "Dallas",
+     "headline": "Dallas: 64\u00b0 in the books, models point to 68\u00b0",
+     "changed": "ECMWF moved the most since yesterday's run: 73\u00b0 \u2192 69\u00b0 (-3.5\u00b0). The morning NBM midpoint was 74\u00b0; the live model consensus now sits at 68\u00b0 (-6.2\u00b0). The market's favorite (70\u00b0 or below) has moved +19\u00a2 on the day to 88\u00a2.",
+     "left": "High so far: 64.4\u00b0, set at 1:00 AM local. Consensus still projects 68\u00b0 \u2014 about 3\u00b0 of climb left on the table, with model peaks clustering around 2 PM. Model spread right now: 3.5\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KDFW \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 70\u00b0 or below at 88\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 66.5,
+       "ECMWF": 69.2,
+       "ICON": 70,
+       "HRRR": 66.5
+      },
+      "consensus": 67.85,
+      "spread": 3.5,
+      "high_so_far": 64.4,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "ECMWF",
+        "old": 72.7,
+        "new": 69.2,
+        "d": -3.5
+       },
+       {
+        "model": "GFS",
+        "old": 64.2,
+        "new": 66.5,
+        "d": 2.3
+       },
+       {
+        "model": "ICON",
+        "old": 70.2,
+        "new": 68.8,
+        "d": -1.4
+       }
+      ],
+      "nbm_p50": 74
+     }
+    },
+    "KHOU": {
+     "city": "Houston",
+     "headline": "Houston: 79\u00b0 in the books and the models have little left",
+     "changed": "GFS moved the most since yesterday's run: 77\u00b0 \u2192 79\u00b0 (+1.9\u00b0). The morning NBM midpoint was 82\u00b0; the live model consensus now sits at 78\u00b0 (-3.6\u00b0). The market's favorite (82\u00b0 to 83\u00b0) has moved +1\u00a2 on the day to 47\u00a2.",
+     "left": "High so far: 78.8\u00b0, set at 9:35 AM local. Consensus projects 78\u00b0, at or below the print already in \u2014 the remaining question is whether a late print ticks one more degree. Model spread right now: 1.3\u00b0 \u2014 the models agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KHOU \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 82\u00b0 to 83\u00b0 at 47\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 79,
+       "ECMWF": 77.7,
+       "ICON": 77.8,
+       "HRRR": 79
+      },
+      "consensus": 78.4,
+      "spread": 1.2999999999999972,
+      "high_so_far": 78.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 77.1,
+        "new": 79,
+        "d": 1.9
+       },
+       {
+        "model": "ICON",
+        "old": 77.2,
+        "new": 77.8,
+        "d": 0.6
+       }
+      ],
+      "nbm_p50": 82
+     }
+    },
+    "KMIA": {
+     "city": "Miami",
+     "headline": "Miami: 84\u00b0 in the books and the models have little left",
+     "changed": "GFS moved the most since yesterday's run: 81\u00b0 \u2192 82\u00b0 (+1.4\u00b0). The morning NBM midpoint was 85\u00b0; the live model consensus now sits at 82\u00b0 (-2.9\u00b0). The market's favorite (85\u00b0 to 86\u00b0) has moved +20\u00a2 on the day to 84\u00a2.",
+     "left": "High so far: 84.2\u00b0, set at 10:20 AM local. Consensus projects 82\u00b0, at or below the print already in \u2014 the remaining question is whether a late print ticks one more degree. Model spread right now: 0.7\u00b0 \u2014 the models agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KMIA \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 85\u00b0 to 86\u00b0 at 84\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 82.1,
+       "ECMWF": 81.8,
+       "ICON": 82.5,
+       "HRRR": 82.1
+      },
+      "consensus": 82.1,
+      "spread": 0.7000000000000028,
+      "high_so_far": 84.2,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 80.7,
+        "new": 82.1,
+        "d": 1.4
+       },
+       {
+        "model": "ICON",
+        "old": 83.7,
+        "new": 82.5,
+        "d": -1.2
+       }
+      ],
+      "nbm_p50": 85
+     }
+    },
+    "KATL": {
+     "city": "Atlanta",
+     "headline": "Atlanta: 61\u00b0 in the books, models point to 62\u00b0",
+     "changed": "GFS moved the most since yesterday's run: 63\u00b0 \u2192 60\u00b0 (-2.2\u00b0). The morning NBM midpoint was 66\u00b0; the live model consensus now sits at 62\u00b0 (-4.3\u00b0). The market's favorite (64\u00b0 to 65\u00b0) has moved +24\u00a2 on the day to 58\u00a2.",
+     "left": "High so far: 60.8\u00b0, set at 11:10 AM local. Consensus still projects 62\u00b0 \u2014 about 1\u00b0 of climb left on the table, with model peaks clustering around 3 PM. Model spread right now: 5.4\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KATL \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 64\u00b0 to 65\u00b0 at 58\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 60.4,
+       "ECMWF": 63,
+       "ICON": 65.8,
+       "HRRR": 60.4
+      },
+      "consensus": 61.7,
+      "spread": 5.399999999999999,
+      "high_so_far": 60.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 62.6,
+        "new": 60.4,
+        "d": -2.2
+       },
+       {
+        "model": "ECMWF",
+        "old": 64.2,
+        "new": 63,
+        "d": -1.2
+       }
+      ],
+      "nbm_p50": 66
+     }
+    },
+    "KLAX": {
+     "city": "Los Angeles",
+     "headline": "Los Angeles: 61\u00b0 in the books, models point to 65\u00b0",
+     "changed": "The morning NBM midpoint was 68\u00b0; the live model consensus now sits at 65\u00b0 (-3.3\u00b0).",
+     "left": "High so far: 60.8\u00b0, set at 12:00 AM local. Consensus still projects 65\u00b0 \u2014 about 4\u00b0 of climb left on the table, with model peaks clustering around 1 PM. Model spread right now: 4.9\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KLAX \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 67\u00b0 to 68\u00b0 at 56\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 63.1,
+       "ECMWF": 66.2,
+       "ICON": 68,
+       "HRRR": 63.1
+      },
+      "consensus": 64.65,
+      "spread": 4.899999999999999,
+      "high_so_far": 60.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "ICON",
+        "old": 67.8,
+        "new": 68,
+        "d": 0.2
+       },
+       {
+        "model": "GFS",
+        "old": 63.1,
+        "new": 63.1,
+        "d": 0
+       }
+      ],
+      "nbm_p50": 68
+     }
+    },
+    "KSFO": {
+     "city": "San Francisco",
+     "headline": "San Francisco: 57\u00b0 in the books and the models have little left",
+     "changed": "The morning NBM midpoint was 59\u00b0; the live model consensus now sits at 57\u00b0 (-1.6\u00b0). The market's favorite (59\u00b0 to 60\u00b0) has moved +3\u00a2 on the day to 61\u00a2.",
+     "left": "High so far: 57.2\u00b0, set at 12:00 AM local. Consensus projects 57\u00b0, at or below the print already in \u2014 the remaining question is whether a late print ticks one more degree. Model spread right now: 1.2\u00b0 \u2014 the models agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KSFO \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 59\u00b0 to 60\u00b0 at 61\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 56.9,
+       "ECMWF": 58.1,
+       "ICON": 57.9,
+       "HRRR": 56.9
+      },
+      "consensus": 57.4,
+      "spread": 1.2000000000000028,
+      "high_so_far": 57.2,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 57.8,
+        "new": 56.9,
+        "d": -0.9
+       },
+       {
+        "model": "ICON",
+        "old": 58,
+        "new": 57.9,
+        "d": -0.1
+       }
+      ],
+      "nbm_p50": 59
+     }
+    },
+    "KSAN": {
+     "city": "San Diego",
+     "headline": "San Diego: 63\u00b0 in the books, models point to 68\u00b0",
+     "changed": "GFS moved the most since yesterday's run: 66\u00b0 \u2192 68\u00b0 (+1.9\u00b0). The market's favorite (69\u00b0 to 70\u00b0) has moved +55\u00a2 on the day to 53\u00a2.",
+     "left": "High so far: 62.6\u00b0, set at 12:00 AM local. Consensus still projects 68\u00b0 \u2014 about 5\u00b0 of climb left on the table, with model peaks clustering around 11 AM. Model spread right now: 2.8\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KSAN \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 69\u00b0 to 70\u00b0 at 53\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 67.7,
+       "ECMWF": 66.6,
+       "ICON": 69.4,
+       "HRRR": 67.7
+      },
+      "consensus": 67.7,
+      "spread": 2.8000000000000114,
+      "high_so_far": 62.6,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 65.8,
+        "new": 67.7,
+        "d": 1.9
+       },
+       {
+        "model": "ICON",
+        "old": 67.9,
+        "new": 69.4,
+        "d": 1.5
+       },
+       {
+        "model": "ECMWF",
+        "old": 66.8,
+        "new": 66.6,
+        "d": -0.2
+       }
+      ],
+      "nbm_p50": 68
+     }
+    },
+    "KDEN": {
+     "city": "Denver",
+     "headline": "Denver: 43\u00b0 in the books and the models have little left",
+     "changed": "ECMWF moved the most since yesterday's run: 41\u00b0 \u2192 44\u00b0 (+3.3\u00b0). The morning NBM midpoint was 40\u00b0; the live model consensus now sits at 43\u00b0 (+2.7\u00b0). The market's favorite (41\u00b0 to 42\u00b0) has moved +49\u00a2 on the day to 76\u00a2.",
+     "left": "High so far: 42.8\u00b0, set at 1:10 AM local. Consensus projects 43\u00b0, at or below the print already in \u2014 the remaining question is whether a late print ticks one more degree. Model spread right now: 2.0\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KDEN \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 41\u00b0 to 42\u00b0 at 76\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 42.2,
+       "ECMWF": 44.2,
+       "ICON": 43.1,
+       "HRRR": 42.2
+      },
+      "consensus": 42.650000000000006,
+      "spread": 2.0,
+      "high_so_far": 42.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "ECMWF",
+        "old": 40.9,
+        "new": 44.2,
+        "d": 3.3
+       },
+       {
+        "model": "ICON",
+        "old": 44.3,
+        "new": 43.1,
+        "d": -1.2
+       },
+       {
+        "model": "GFS",
+        "old": 41.1,
+        "new": 42.2,
+        "d": 1.1
+       }
+      ],
+      "nbm_p50": 40
+     }
+    },
+    "KMDW": {
+     "city": "Chicago",
+     "headline": "Chicago: 54\u00b0 in the books, models point to 57\u00b0",
+     "changed": "ECMWF moved the most since yesterday's run: 56\u00b0 \u2192 58\u00b0 (+2.9\u00b0). The morning NBM midpoint was 59\u00b0; the live model consensus now sits at 57\u00b0 (-2.5\u00b0). The market's favorite (59\u00b0 to 60\u00b0) has moved +11\u00a2 on the day to 45\u00a2.",
+     "left": "High so far: 53.6\u00b0, set at 10:00 AM local. Consensus still projects 57\u00b0 \u2014 about 3\u00b0 of climb left on the table, with model peaks clustering around 3 PM. Model spread right now: 2.3\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KMDW \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 59\u00b0 to 60\u00b0 at 45\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 56.2,
+       "ECMWF": 58.5,
+       "ICON": 56.9,
+       "HRRR": 56.2
+      },
+      "consensus": 56.55,
+      "spread": 2.299999999999997,
+      "high_so_far": 53.6,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "ECMWF",
+        "old": 55.6,
+        "new": 58.5,
+        "d": 2.9
+       },
+       {
+        "model": "GFS",
+        "old": 54.8,
+        "new": 56.2,
+        "d": 1.4
+       },
+       {
+        "model": "ICON",
+        "old": 55.9,
+        "new": 56.9,
+        "d": 1
+       }
+      ],
+      "nbm_p50": 59
+     }
+    },
+    "KMSP": {
+     "city": "Minneapolis",
+     "headline": "Minneapolis: 43\u00b0 in the books, models point to 48\u00b0",
+     "changed": "GFS moved the most since yesterday's run: 47\u00b0 \u2192 49\u00b0 (+1.9\u00b0). The morning NBM midpoint was 49\u00b0; the live model consensus now sits at 48\u00b0 (-1.2\u00b0). The market's favorite (48\u00b0 to 49\u00b0) has moved +22\u00a2 on the day to 51\u00a2.",
+     "left": "High so far: 42.8\u00b0, set at 12:00 AM local. Consensus still projects 48\u00b0 \u2014 about 5\u00b0 of climb left on the table, with model peaks clustering around 3 PM. Model spread right now: 2.8\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KMSP \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 48\u00b0 to 49\u00b0 at 51\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 48.7,
+       "ECMWF": 46.8,
+       "ICON": 45.9,
+       "HRRR": 48.7
+      },
+      "consensus": 47.75,
+      "spread": 2.8000000000000043,
+      "high_so_far": 42.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 46.8,
+        "new": 48.7,
+        "d": 1.9
+       }
+      ],
+      "nbm_p50": 49
+     }
+    },
+    "KOKC": {
+     "city": "Oklahoma City",
+     "headline": "Oklahoma City: 61\u00b0 in the books, models point to 65\u00b0",
+     "changed": "ECMWF moved the most since yesterday's run: 69\u00b0 \u2192 67\u00b0 (-2.1\u00b0). The morning NBM midpoint was 69\u00b0; the live model consensus now sits at 65\u00b0 (-4.1\u00b0). The market's favorite (65\u00b0 or below) has moved +34\u00a2 on the day to 70\u00a2.",
+     "left": "High so far: 60.8\u00b0, set at 12:00 AM local. Consensus still projects 65\u00b0 \u2014 about 4\u00b0 of climb left on the table, with model peaks clustering around 3 PM. Model spread right now: 4.9\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KOKC \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 65\u00b0 or below at 70\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 63.1,
+       "ECMWF": 66.7,
+       "ICON": 68,
+       "HRRR": 63.1
+      },
+      "consensus": 64.9,
+      "spread": 4.899999999999999,
+      "high_so_far": 60.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "ECMWF",
+        "old": 68.8,
+        "new": 66.7,
+        "d": -2.1
+       },
+       {
+        "model": "GFS",
+        "old": 61.4,
+        "new": 63.1,
+        "d": 1.7
+       }
+      ],
+      "nbm_p50": 69
+     }
+    },
+    "KMSY": {
+     "city": "New Orleans",
+     "headline": "New Orleans: 73\u00b0 in the books, models point to 79\u00b0",
+     "changed": "GFS moved the most since yesterday's run: 74\u00b0 \u2192 79\u00b0 (+5.8\u00b0). The market's favorite (78\u00b0 to 79\u00b0) has moved +8\u00a2 on the day to 43\u00a2.",
+     "left": "High so far: 73.4\u00b0, set at 10:05 AM local. Consensus still projects 79\u00b0 \u2014 about 5\u00b0 of climb left on the table, with model peaks clustering around 1 PM. Model spread right now: 3.5\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KMSY \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 78\u00b0 to 79\u00b0 at 43\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 79.4,
+       "ECMWF": 75.9,
+       "ICON": 78,
+       "HRRR": 79.4
+      },
+      "consensus": 78.7,
+      "spread": 3.5,
+      "high_so_far": 73.4,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 73.6,
+        "new": 79.4,
+        "d": 5.8
+       },
+       {
+        "model": "ICON",
+        "old": 77.5,
+        "new": 78,
+        "d": 0.5
+       },
+       {
+        "model": "ECMWF",
+        "old": 75.7,
+        "new": 75.9,
+        "d": 0.2
+       }
+      ],
+      "nbm_p50": 78
+     }
+    },
+    "KSAT": {
+     "city": "San Antonio",
+     "headline": "San Antonio: 73\u00b0 in the books, models point to 79\u00b0",
+     "changed": "GFS moved the most since yesterday's run: 77\u00b0 \u2192 79\u00b0 (+1.6\u00b0). The morning NBM midpoint was 81\u00b0; the live model consensus now sits at 79\u00b0 (-2.3\u00b0). The market's favorite (80\u00b0 to 81\u00b0) has moved +7\u00a2 on the day to 46\u00a2.",
+     "left": "High so far: 73.4\u00b0, set at 10:10 AM local. Consensus still projects 79\u00b0 \u2014 about 5\u00b0 of climb left on the table, with model peaks clustering around 3 PM. Model spread right now: 0.1\u00b0 \u2014 the models agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KSAT \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 80\u00b0 to 81\u00b0 at 46\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 78.7,
+       "ECMWF": 78.7,
+       "ICON": 78.8,
+       "HRRR": 78.7
+      },
+      "consensus": 78.7,
+      "spread": 0.09999999999999432,
+      "high_so_far": 73.4,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 77.1,
+        "new": 78.7,
+        "d": 1.6
+       }
+      ],
+      "nbm_p50": 81
+     }
+    },
+    "KAUS": {
+     "city": "Austin",
+     "headline": "Austin: 73\u00b0 in the books, models point to 77\u00b0",
+     "changed": "GFS moved the most since yesterday's run: 74\u00b0 \u2192 76\u00b0 (+2.5\u00b0). The morning NBM midpoint was 82\u00b0; the live model consensus now sits at 77\u00b0 (-4.8\u00b0). The market's favorite (79\u00b0 to 80\u00b0) has moved +49\u00a2 on the day to 45\u00a2.",
+     "left": "High so far: 73.4\u00b0, set at 9:25 AM local. Consensus still projects 77\u00b0 \u2014 about 4\u00b0 of climb left on the table, with model peaks clustering around 1 PM. Model spread right now: 2.3\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KAUS \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 79\u00b0 to 80\u00b0 at 45\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 76.5,
+       "ECMWF": 77.8,
+       "ICON": 78.8,
+       "HRRR": 76.5
+      },
+      "consensus": 77.15,
+      "spread": 2.299999999999997,
+      "high_so_far": 73.4,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 74,
+        "new": 76.5,
+        "d": 2.5
+       },
+       {
+        "model": "ECMWF",
+        "old": 79.8,
+        "new": 77.8,
+        "d": -2
+       },
+       {
+        "model": "ICON",
+        "old": 79.9,
+        "new": 78.8,
+        "d": -1.1
+       }
+      ],
+      "nbm_p50": 82
+     }
+    },
+    "KSDF": {
+     "city": "Louisville",
+     "headline": "Louisville: 59\u00b0 in the books, models point to 64\u00b0",
+     "changed": "GFS moved the most since yesterday's run: 59\u00b0 \u2192 64\u00b0 (+4.8\u00b0). The morning NBM midpoint was 65\u00b0; the live model consensus now sits at 64\u00b0 (-1.1\u00b0). The market's favorite (65\u00b0 to 66\u00b0) has moved +9\u00a2 on the day to 45\u00a2.",
+     "left": "High so far: 59.0\u00b0, set at 10:45 AM local. Consensus still projects 64\u00b0 \u2014 about 5\u00b0 of climb left on the table, with model peaks clustering around 3 PM. Model spread right now: 3.6\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KSDF \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 65\u00b0 to 66\u00b0 at 45\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 63.9,
+       "ECMWF": 60.3,
+       "ICON": 63.9,
+       "HRRR": 63.9
+      },
+      "consensus": 63.9,
+      "spread": 3.6000000000000014,
+      "high_so_far": 59.0,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 59.1,
+        "new": 63.9,
+        "d": 4.8
+       },
+       {
+        "model": "ICON",
+        "old": 62.3,
+        "new": 63.9,
+        "d": 1.6
+       }
+      ],
+      "nbm_p50": 65
+     }
+    },
+    "KNYC": {
+     "city": "New York",
+     "headline": "New York: 51\u00b0 in the books, models point to 52\u00b0",
+     "changed": "ICON moved the most since yesterday's run: 54\u00b0 \u2192 53\u00b0 (-1.4\u00b0). The morning NBM midpoint was 55\u00b0; the live model consensus now sits at 52\u00b0 (-2.6\u00b0). The market's favorite (56\u00b0 to 57\u00b0) has moved -4\u00a2 on the day to 53\u00a2.",
+     "left": "High so far: 51.1\u00b0, set at 10:51 AM local. Consensus still projects 52\u00b0 \u2014 about 1\u00b0 of climb left on the table, with model peaks clustering around 2 PM. Model spread right now: 2.2\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KNYC \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 56\u00b0 to 57\u00b0 at 53\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 52.4,
+       "ECMWF": 50.7,
+       "ICON": 52.9,
+       "HRRR": 52.4
+      },
+      "consensus": 52.4,
+      "spread": 2.1999999999999957,
+      "high_so_far": 51.08,
+      "obs_src": "NWS hourly",
+      "revisions": [
+       {
+        "model": "ICON",
+        "old": 54.3,
+        "new": 52.9,
+        "d": -1.4
+       },
+       {
+        "model": "ECMWF",
+        "old": 51.9,
+        "new": 50.7,
+        "d": -1.2
+       },
+       {
+        "model": "GFS",
+        "old": 52.2,
+        "new": 52.4,
+        "d": 0.2
+       }
+      ],
+      "nbm_p50": 55
+     }
+    },
+    "KEWR": {
+     "city": "Newark",
+     "headline": "Newark: 54\u00b0 in the books and the models have little left",
+     "changed": "ICON moved the most since yesterday's run: 55\u00b0 \u2192 54\u00b0 (-1.6\u00b0). The morning NBM midpoint was 57\u00b0; the live model consensus now sits at 53\u00b0 (-3.7\u00b0). The market's favorite (57\u00b0 to 58\u00b0) has moved +9\u00a2 on the day to 74\u00a2.",
+     "left": "High so far: 53.6\u00b0, set at 11:10 AM local. Consensus projects 53\u00b0, at or below the print already in \u2014 the remaining question is whether a late print ticks one more degree. Model spread right now: 1.6\u00b0 \u2014 the models agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KEWR \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 57\u00b0 to 58\u00b0 at 74\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 53.3,
+       "ECMWF": 51.9,
+       "ICON": 53.5,
+       "HRRR": 53.3
+      },
+      "consensus": 53.3,
+      "spread": 1.6000000000000014,
+      "high_so_far": 53.6,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "ICON",
+        "old": 55.1,
+        "new": 53.5,
+        "d": -1.6
+       },
+       {
+        "model": "ECMWF",
+        "old": 53.2,
+        "new": 51.9,
+        "d": -1.3
+       },
+       {
+        "model": "GFS",
+        "old": 53.3,
+        "new": 53.3,
+        "d": 0
+       }
+      ],
+      "nbm_p50": 57
+     }
+    },
+    "KTTN": {
+     "city": "Trenton",
+     "headline": "Trenton: 52\u00b0 in the books, models point to 52\u00b0",
+     "changed": "ICON moved the most since yesterday's run: 55\u00b0 \u2192 54\u00b0 (-1.5\u00b0). The morning NBM midpoint was 56\u00b0; the live model consensus now sits at 52\u00b0 (-3.5\u00b0). The market's favorite (56\u00b0 to 57\u00b0) has moved +63\u00a2 on the day to 56\u00a2.",
+     "left": "High so far: 51.8\u00b0, set at 10:50 AM local. Consensus still projects 52\u00b0 \u2014 about 1\u00b0 of climb left on the table, with model peaks clustering around 1 PM. Model spread right now: 2.2\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KTTN \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 56\u00b0 to 57\u00b0 at 56\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 51.5,
+       "ECMWF": 53.4,
+       "ICON": 53.7,
+       "HRRR": 51.5
+      },
+      "consensus": 52.45,
+      "spread": 2.200000000000003,
+      "high_so_far": 51.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "ICON",
+        "old": 55.2,
+        "new": 53.7,
+        "d": -1.5
+       },
+       {
+        "model": "GFS",
+        "old": 53,
+        "new": 51.5,
+        "d": -1.5
+       }
+      ],
+      "nbm_p50": 56
+     }
+    },
+    "KPHL": {
+     "city": "Philadelphia",
+     "headline": "Philadelphia: 52\u00b0 in the books, models point to 53\u00b0",
+     "changed": "GFS moved the most since yesterday's run: 54\u00b0 \u2192 52\u00b0 (-1.9\u00b0). The morning NBM midpoint was 58\u00b0; the live model consensus now sits at 53\u00b0 (-4.8\u00b0). The market's favorite (57\u00b0 to 58\u00b0) has moved +5\u00a2 on the day to 64\u00a2.",
+     "left": "High so far: 51.8\u00b0, set at 11:00 AM local. Consensus still projects 53\u00b0 \u2014 about 1\u00b0 of climb left on the table, with model peaks clustering around 3 PM. Model spread right now: 3.0\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KPHL \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 57\u00b0 to 58\u00b0 at 64\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 52.4,
+       "ECMWF": 55.4,
+       "ICON": 54.1,
+       "HRRR": 52.4
+      },
+      "consensus": 53.25,
+      "spread": 3.0,
+      "high_so_far": 51.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 54.3,
+        "new": 52.4,
+        "d": -1.9
+       },
+       {
+        "model": "ICON",
+        "old": 55.8,
+        "new": 54.1,
+        "d": -1.7
+       },
+       {
+        "model": "ECMWF",
+        "old": 56.5,
+        "new": 55.4,
+        "d": -1.1
+       }
+      ],
+      "nbm_p50": 58
+     }
+    },
+    "KDCA": {
+     "city": "Washington DC",
+     "headline": "Washington DC: 52\u00b0 in the books, models point to 56\u00b0",
+     "changed": "GFS moved the most since yesterday's run: 58\u00b0 \u2192 55\u00b0 (-2.7\u00b0). The morning NBM midpoint was 61\u00b0; the live model consensus now sits at 56\u00b0 (-4.9\u00b0). The market's favorite (59\u00b0 to 60\u00b0) has moved +21\u00a2 on the day to 62\u00a2.",
+     "left": "High so far: 51.8\u00b0, set at 11:05 AM local. Consensus still projects 56\u00b0 \u2014 about 4\u00b0 of climb left on the table, with model peaks clustering around 3 PM. Model spread right now: 3.2\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KDCA \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 59\u00b0 to 60\u00b0 at 62\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 54.8,
+       "ECMWF": 58,
+       "ICON": 57.5,
+       "HRRR": 54.8
+      },
+      "consensus": 56.15,
+      "spread": 3.200000000000003,
+      "high_so_far": 51.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "GFS",
+        "old": 57.5,
+        "new": 54.8,
+        "d": -2.7
+       },
+       {
+        "model": "ECMWF",
+        "old": 59.6,
+        "new": 58,
+        "d": -1.6
+       },
+       {
+        "model": "ICON",
+        "old": 58.2,
+        "new": 57.5,
+        "d": -0.7
+       }
+      ],
+      "nbm_p50": 61
+     }
+    },
+    "KBOS": {
+     "city": "Boston",
+     "headline": "Boston: 52\u00b0 in the books and the models have little left",
+     "changed": "ECMWF moved the most since yesterday's run: 53\u00b0 \u2192 52\u00b0 (-1.1\u00b0). The morning NBM midpoint was 55\u00b0; the live model consensus now sits at 52\u00b0 (-3.5\u00b0). The market's favorite (56\u00b0 to 57\u00b0) has moved +12\u00a2 on the day to 65\u00a2.",
+     "left": "High so far: 51.8\u00b0, set at 10:45 AM local. Consensus projects 52\u00b0, at or below the print already in \u2014 the remaining question is whether a late print ticks one more degree. Model spread right now: 2.2\u00b0 \u2014 the models do not agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KBOS \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 56\u00b0 to 57\u00b0 at 65\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 51.5,
+       "ECMWF": 51.5,
+       "ICON": 53.7,
+       "HRRR": 51.5
+      },
+      "consensus": 51.5,
+      "spread": 2.200000000000003,
+      "high_so_far": 51.8,
+      "obs_src": "MADIS 5-min",
+      "revisions": [
+       {
+        "model": "ECMWF",
+        "old": 52.6,
+        "new": 51.5,
+        "d": -1.1
+       }
+      ],
+      "nbm_p50": 55
+     }
+    },
+    "KSEA": {
+     "city": "Seattle",
+     "headline": "Seattle: 45\u00b0 in the books, models point to 46\u00b0",
+     "changed": "The market's favorite (46\u00b0 to 47\u00b0) has moved +21\u00a2 on the day to 67\u00a2.",
+     "left": "High so far: 44.6\u00b0, set at 12:00 AM local. Consensus still projects 46\u00b0 \u2014 about 2\u00b0 of climb left on the table, with model peaks clustering around 3 PM. Model spread right now: 0.5\u00b0 \u2014 the models agree.",
+     "settles": "Settles on the NWS Climatological Report (Daily) for KSEA \u2014 the official high is the highest whole degree in the final report. The market's current favorite is 46\u00b0 to 47\u00b0 at 67\u00a2.",
+     "facts": {
+      "highs": {
+       "GFS": 46.3,
+       "ECMWF": 46,
+       "ICON": 46.5,
+       "HRRR": 46.3
+      },
+      "consensus": 46.3,
+      "spread": 0.5,
+      "high_so_far": 44.6,
+      "obs_src": "MADIS 5-min",
+      "revisions": [],
+      "nbm_p50": 46
+     }
+    }
+   }
   }
  }
 }
