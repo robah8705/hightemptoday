@@ -1454,7 +1454,7 @@
         </div>
 
         <div class="sponsor-mock-tag" style="max-width:215px">
-          Every big print in yesterday's 24 Kalshi weather markets — settled, scored, and graded. The day's loudest "whale" risked $48.56.
+          Every big print in the 24 Kalshi weather markets — settled, scored, and graded contracts. The loudest "whale" in the latest tape risked $48.56.
         </div>
 
         <button class="sponsor-mock-cta" style="background:#00d4aa;color:#06141f;">
@@ -1469,15 +1469,6 @@
   </div>
 </a>
 
-        <!-- DESK POLL -->
-    <div class="poll-card" id="deskPoll">
-      <div class="poll-label">DESK POLL · HAVE YOUR SAY</div>
-      <div class="poll-q">What brings you to HighTempToday?</div>
-      <div class="poll-sub">The chats and the inbox have been quiet — so tell us with one tap. No signup, no email.</div>
-      <div id="pollOpts"></div>
-      <div class="poll-total" id="pollTotal">Tap one — the split shows right away.</div>
-    </div>
-
     <!-- GUIDE CARDS (DRAFT Nov 23 — replace PRO upsell) -->
     <a class="guide-card" href="why-did-my-kalshi-weather-bet-lose.html">
       <div class="gc-eyebrow">SETTLEMENT · THE REFEREE</div>
@@ -1491,15 +1482,6 @@
       <div class="gc-desc">New to temperature markets? Brackets, fees, settlement, and your first trade — the whole game in one read, from a desk that trades it daily.</div>
       <div class="gc-cta">Start the walkthrough →</div>
     </a>
-
-    <!-- LEADERBOARD WIDGET -->
-    <div class="widget">
-      <div class="widget-header">
-        <div class="widget-title">TOP 10 HIGHS</div>
-        <div style="font-family:'DM Mono',monospace;font-size:10px;color:var(--muted)">TODAY</div>
-      </div>
-      <div class="widget-body" id="leaderboard"></div>
-    </div>
 
     <!-- OWN PRODUCT CARD — Weather Trading Guide, free PDF (replaced the Playbook card Nov 24, 2026 when the Playbook was shelved on HTT) -->
     <div class="upsell-widget product-widget" id="guideCard">
@@ -1803,7 +1785,6 @@ function showErrorState() {
 // ── RENDER ALL ──
 function renderAll() {
   renderCities(currentFilter);
-  renderLeaderboard();
   renderRace();
   renderTicker();
   renderMarkets();
@@ -2002,26 +1983,6 @@ function filterCards(type, btn) {
   document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   renderCities(type);
-}
-
-// ── LEADERBOARD ──
-function renderLeaderboard() {
-  const sorted = [...cities].sort((a,b) => b.temp - a.temp).slice(0, 10);
-  const el = document.getElementById('leaderboard');
-
-  el.innerHTML = sorted.map((c, i) => {
-    const color = getTempColor(c.temp);
-    const ago = timeAgo(c.observed_at);
-    const agoStyle = timeAgoClass(c.observed_at);
-    return `
-      <div class="leaderboard-row" onclick="openPrints('${c.stid}', '${c.city}')" title="See the official NWS prints for ${c.stid}">
-        <span class="lb-rank">${i+1}</span>
-        <span class="lb-city">${c.city}</span>
-        <span class="lb-temp" style="color:${color}">${c.temp}°</span>
-        <span class="lb-delta" ${agoStyle}>${ago}</span>
-      </div>
-    `;
-  }).join('');
 }
 
 // ── RACE TO THE PEAK (hero panel) ──
@@ -2517,6 +2478,7 @@ if (new URLSearchParams(location.search).get('sent') === '1') { var cb = documen
       <p class="sf-blurb">Live highs, model odds and the settled record for Kalshi's 24 daily high-temperature markets. Climate prediction markets only — that's the whole site.</p>
       <div class="sf-social">
         <a href="https://www.instagram.com/hightemptoday/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://x.com/hightemptoday" target="_blank" rel="noopener">X</a>
         <a href="https://www.snapchat.com/@hightemptoday" target="_blank" rel="noopener">Snapchat</a>
       </div>
       <div class="sf-badge">
@@ -2581,74 +2543,7 @@ function igFollow(){ igClick('popup'); try{ localStorage.setItem('htt_ig_state',
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') igDismiss(); });
 })();
 </script>
-<script>
-// DESK POLL — client. One poll, one vote per browser.
-(function () {
-  var POLL_ID = 'brings-you';
-  var KEY = 'htt_poll_' + POLL_ID;
-  var card = document.getElementById('deskPoll');
-  if (!card) return;
-  var optsEl = document.getElementById('pollOpts');
-  var totalEl = document.getElementById('pollTotal');
-  var OPTIONS = [
-    { id: 'kalshi', label: 'Trading temp markets on Kalshi' },
-    { id: 'polymarket', label: 'Trading on Polymarket' },
-    { id: 'starting', label: 'Thinking about starting' },
-    { id: 'weather', label: 'Just here for the weather' }
-  ];
-  function myVote() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
-  function renderResults(tally) {
-    var total = tally.total || 0;
-    var mine = myVote();
-    optsEl.innerHTML = '';
-    OPTIONS.forEach(function (o) {
-      var n = (tally.counts && tally.counts[o.id]) || 0;
-      var pct = total ? Math.round(n / total * 100) : 0;
-      var row = document.createElement('div');
-      row.className = 'poll-row' + (mine === o.id ? ' mine' : '');
-      row.innerHTML = '<div class="poll-row-top"><span class="poll-row-label">' + o.label +
-        (mine === o.id ? ' <span class="poll-you">YOUR PICK</span>' : '') +
-        '</span><span class="poll-pct">' + pct + '%</span></div>' +
-        '<div class="poll-track"><div class="poll-fill" style="width:' + pct + '%"></div></div>';
-      optsEl.appendChild(row);
-    });
-    totalEl.textContent = total + (total === 1 ? ' vote' : ' votes') + ' so far — the desk reads every tally.';
-  }
-  function renderButtons() {
-    optsEl.innerHTML = '';
-    OPTIONS.forEach(function (o) {
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'poll-opt';
-      b.textContent = o.label;
-      b.addEventListener('click', function () { vote(o.id); });
-      optsEl.appendChild(b);
-    });
-    totalEl.textContent = 'Tap one — the split shows right away.';
-  }
-  function vote(id) {
-    try { localStorage.setItem(KEY, id); } catch (e) { /* private mode: vote still counts server-side */ }
-    if (typeof gtag === 'function') gtag('event', 'poll_vote', { poll_id: POLL_ID, choice: id });
-    optsEl.querySelectorAll('button').forEach(function (b) { b.disabled = true; });
-    fetch('/.netlify/functions/poll', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ id: POLL_ID, choice: id })
-    }).then(function (r) { return r.json(); })
-      .then(renderResults)
-      .catch(function () { totalEl.textContent = 'Vote counted locally — results are having trouble loading.'; });
-  }
-  function fetchTally() {
-    fetch('/.netlify/functions/poll?id=' + POLL_ID)
-      .then(function (r) { return r.json(); })
-      .then(renderResults)
-      .catch(function () { totalEl.textContent = 'Results are having trouble loading — your vote is saved in this browser.'; });
-  }
-  if (myVote()) { totalEl.textContent = 'Loading the split…'; fetchTally(); }
-  else renderButtons();
-})();
 
-</script>
 
 <script>
 /* ===== TRADER BOARD ===== */
