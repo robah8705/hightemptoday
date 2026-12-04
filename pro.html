@@ -1619,7 +1619,8 @@ function renderForecast() {
 // ---- boot ----
 const sel = $("citySel");
 for (const e of STATIONS) { const o = document.createElement("option"); o.value = e.stid; o.textContent = `${e.city} — ${e.stid}`; sel.appendChild(o); }
-sel.value = "KPHL";
+const bootStid = new URLSearchParams(location.search).get("city");
+sel.value = STATIONS.some(e => e.stid === bootStid) ? bootStid : "KPHL";
 sel.addEventListener("change", () => { animOnce(); loadCity(STATIONS.find(e => e.stid === sel.value)); });
 drawCurve = mount("figCurve", curveDraw); drawSpag = mount("figSpag", spagDraw); drawClock = mount("figClock", clockDraw);
 drawStrip = mount("figStrip", stripDraw); drawFc = mount("figFc", fcDraw);
@@ -1642,7 +1643,7 @@ $("betaForm").addEventListener("submit", async (e) => {
     e.target.querySelector("input[type=email]").value = "";
   } catch (err) { st.textContent = "That didn't go through — try once more in a moment."; }
 });
-loadCity(STATIONS.find(e => e.stid === "KPHL"));
+loadCity(STATIONS.find(e => e.stid === sel.value));
 setInterval(() => { if (S) loadCity(S.entry); }, 300000);
 </script>
 </body></html>
