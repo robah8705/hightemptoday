@@ -76,6 +76,9 @@ tr.fav td{background:rgba(255,179,64,.05)}
 tr.cons td{border-top:2px solid var(--border);font-weight:600;background:rgba(255,255,255,.02)}
 .toggle{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);cursor:pointer;user-select:none}
 .toggle input{accent-color:var(--accent);width:15px;height:15px;cursor:pointer}
+#oddsPanel{position:relative;padding-bottom:48px}
+.trade-btn{position:absolute;right:16px;bottom:14px;color:var(--accent3);font-weight:600;font-size:12px;text-decoration:none}
+.trade-btn:hover{text-decoration:underline}
 .clockwrap{margin:8px 0 4px}
 .lockstate{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:2px;line-height:1.05;margin:6px 0}
 .kv{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:5.5px 0;border-bottom:1px solid rgba(30,30,46,.6)}
@@ -271,11 +274,12 @@ h1 sup{font-family:'DM Mono',monospace;font-size:13px;letter-spacing:1px;color:v
   </div>
 
   <div class="grid eq">
-    <div class="panel">
+    <div class="panel" id="oddsPanel">
       <h2>Projected Bracket Odds <span class="tag">NBM distribution</span></h2>
       <div class="sub">Our model's odds for today's Kalshi brackets, from the NBM percentile distribution. Information, not a recommendation — the market prices its own view next to it.</div>
       <label class="toggle" style="margin-bottom:8px"><input type="checkbox" id="cmpToggle" checked> Compare market prices (fee-adjusted gap)</label>
       <div id="oddsTable"></div>
+      <a class="trade-btn" id="kalshiTradeBtn" href="https://kalshi.com/markets/kxhighphil" target="_blank" rel="noopener">Trade on Kalshi ↗</a>
     </div>
     <div class="panel">
       <h2>Models — Projected High <span class="tag" id="modelTag"></span></h2>
@@ -942,6 +946,7 @@ async function watchSubscribe() {
 function render() { renderHeader(); renderCurve(); renderClock(); renderSpaghetti(); renderOdds(); renderModels(); renderBias(); renderObs(); renderSolar(); renderReleases(); renderCLI(); renderProfile(); renderForecast(); renderDigest(); renderDeskCall(); renderIndex(); const wc = $("watchCityName"); if (wc && S) wc.textContent = S.entry.city; }
 
 function renderHeader() {
+  const tb = $("kalshiTradeBtn"); if (tb) tb.href = `https://kalshi.com/markets/${S.entry.series.toLowerCase()}`;
   const tz = S.tz, nowE = Date.now() / 1000;
   const d = dayObs(), last = d[d.length - 1], hi = highSoFar();
   const cons = consensus();
