@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:18:59.424190-05:00",
+ "generated_at": "2026-12-03T23:49:03.508508-05:00",
  "roster_tracked": 15,
  "traders": {
   "tempChecker73": {
@@ -239,14 +239,20 @@
         {
          "trader": "mpgent",
          "side": "YES",
-         "contracts": 1
+         "contracts": 2
         }
        ]
       },
       {
        "market": "KXHIGHCHI-26DEC04-B58.5",
        "label": "58\u00b0 to 59\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "NO",
+         "contracts": 1
+        }
+       ]
       },
       {
        "market": "KXHIGHCHI-26DEC04-B60.5",
@@ -629,6 +635,11 @@
        "label": "69\u00b0 to 70\u00b0",
        "holders": [
         {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 60
+        },
+        {
          "trader": "deadprogrammer",
          "side": "YES",
          "contracts": 31
@@ -881,8 +892,8 @@
        "holders": [
         {
          "trader": "mpgent",
-         "side": "YES",
-         "contracts": 2
+         "side": "NO",
+         "contracts": 1
         }
        ]
       },
@@ -892,7 +903,7 @@
        "holders": [
         {
          "trader": "mpgent",
-         "side": "NO",
+         "side": "YES",
          "contracts": 1
         }
        ]
@@ -1754,7 +1765,7 @@
         {
          "trader": "deadprogrammer",
          "side": "YES",
-         "contracts": 35
+         "contracts": 130
         }
        ]
       },
