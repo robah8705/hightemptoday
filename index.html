@@ -1906,7 +1906,7 @@ function renderCities(filter = 'all') {
           <span ${agoStyle}>⏱ ${ago}${obsT ? ` · ${obsT} ET` : ''}</span>
         </div>
         <div class="hs-strip" data-hstrip="${c.stid}"></div>
-        <div class="city-prints">OFFICIAL PRINTS · NWS ↗</div>
+        <a class="city-prints" href="pro.html?city=${c.stid}" onclick="event.stopPropagation()" style="text-decoration:none;display:block">OPEN IN PRO ↗</a>
       </div>
     `;
   };
