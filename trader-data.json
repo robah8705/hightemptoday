@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:57:29.311078-05:00",
+ "generated_at": "2026-12-05T00:24:47.023415-05:00",
  "roster_tracked": 15,
  "traders": {
   "tempChecker73": {
@@ -64,13 +64,162 @@
   }
  },
  "cities": {
+  "KXHIGHNY": {
+   "city": "New York",
+   "events": [
+    {
+     "event": "KXHIGHNY-26DEC05",
+     "date": "2026-12-05",
+     "when": "today",
+     "brackets": [
+      {
+       "market": "KXHIGHNY-26DEC05-T65",
+       "label": "64\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHNY-26DEC05-B65.5",
+       "label": "65\u00b0 to 66\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHNY-26DEC05-B67.5",
+       "label": "67\u00b0 to 68\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 1
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHNY-26DEC05-B69.5",
+       "label": "69\u00b0 to 70\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 49
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHNY-26DEC05-B71.5",
+       "label": "71\u00b0 to 72\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 60
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHNY-26DEC05-T72",
+       "label": "73\u00b0 or above",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 60
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "event": "KXHIGHNY-26DEC04",
+     "date": "2026-12-04",
+     "when": "settling",
+     "brackets": [
+      {
+       "market": "KXHIGHNY-26DEC04-T56",
+       "label": "55\u00b0 or below",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 14
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHNY-26DEC04-B56.5",
+       "label": "56\u00b0 to 57\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 62
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHNY-26DEC04-B58.5",
+       "label": "58\u00b0 to 59\u00b0",
+       "holders": [
+        {
+         "trader": "tempChecker73",
+         "side": "YES",
+         "contracts": 479
+        },
+        {
+         "trader": "grin.pass",
+         "side": "NO",
+         "contracts": 1
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHNY-26DEC04-B60.5",
+       "label": "60\u00b0 to 61\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 59
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHNY-26DEC04-B62.5",
+       "label": "62\u00b0 to 63\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 60
+        },
+        {
+         "trader": "voxindie",
+         "side": "NO",
+         "contracts": 194
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHNY-26DEC04-T63",
+       "label": "64\u00b0 or above",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 60
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "KXHIGHLAX": {
    "city": "Los Angeles",
    "events": [
     {
      "event": "KXHIGHLAX-26DEC05",
      "date": "2026-12-05",
-     "when": "tomorrow",
+     "when": "today",
      "brackets": [
       {
        "market": "KXHIGHLAX-26DEC05-T63",
@@ -86,33 +235,40 @@
       {
        "market": "KXHIGHLAX-26DEC05-B63.5",
        "label": "63\u00b0 to 64\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHLAX-26DEC05-B65.5",
-       "label": "65\u00b0 to 66\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHLAX-26DEC05-B67.5",
-       "label": "67\u00b0 to 68\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHLAX-26DEC05-B69.5",
-       "label": "69\u00b0 to 70\u00b0",
        "holders": [
         {
          "trader": "mpgent",
          "side": "YES",
-         "contracts": 32
-        },
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 32
+         "contracts": 60
         }
        ]
+      },
+      {
+       "market": "KXHIGHLAX-26DEC05-B65.5",
+       "label": "65\u00b0 to 66\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 3
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHLAX-26DEC05-B67.5",
+       "label": "67\u00b0 to 68\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "NO",
+         "contracts": 3
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHLAX-26DEC05-B69.5",
+       "label": "69\u00b0 to 70\u00b0",
+       "holders": []
       },
       {
        "market": "KXHIGHLAX-26DEC05-T70",
@@ -121,7 +277,7 @@
         {
          "trader": "mpgent",
          "side": "YES",
-         "contracts": 60
+         "contracts": 18
         }
        ]
       }
@@ -130,7 +286,7 @@
     {
      "event": "KXHIGHLAX-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHLAX-26DEC04-T63",
@@ -178,11 +334,6 @@
          "trader": "mpgent",
          "side": "YES",
          "contracts": 59
-        },
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 21
         }
        ]
       },
@@ -207,7 +358,7 @@
     {
      "event": "KXHIGHMIA-26DEC05",
      "date": "2026-12-05",
-     "when": "tomorrow",
+     "when": "today",
      "brackets": [
       {
        "market": "KXHIGHMIA-26DEC05-T82",
@@ -223,7 +374,13 @@
       {
        "market": "KXHIGHMIA-26DEC05-B82.5",
        "label": "82\u00b0 to 83\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 9
+        }
+       ]
       },
       {
        "market": "KXHIGHMIA-26DEC05-B84.5",
@@ -279,7 +436,7 @@
     {
      "event": "KXHIGHMIA-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHMIA-26DEC04-T82",
@@ -358,181 +515,6 @@
        ]
       }
      ]
-    },
-    {
-     "event": "KXHIGHMIA-26DEC03",
-     "date": "2026-12-03",
-     "when": "settling",
-     "brackets": [
-      {
-       "market": "KXHIGHMIA-26DEC03-T81",
-       "label": "80\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHMIA-26DEC03-B81.5",
-       "label": "81\u00b0 to 82\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHMIA-26DEC03-B83.5",
-       "label": "83\u00b0 to 84\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHMIA-26DEC03-B85.5",
-       "label": "85\u00b0 to 86\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHMIA-26DEC03-B87.5",
-       "label": "87\u00b0 to 88\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHMIA-26DEC03-T88",
-       "label": "89\u00b0 or above",
-       "holders": []
-      }
-     ]
-    }
-   ]
-  },
-  "KXHIGHNY": {
-   "city": "New York",
-   "events": [
-    {
-     "event": "KXHIGHNY-26DEC05",
-     "date": "2026-12-05",
-     "when": "tomorrow",
-     "brackets": [
-      {
-       "market": "KXHIGHNY-26DEC05-T65",
-       "label": "64\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHNY-26DEC05-B65.5",
-       "label": "65\u00b0 to 66\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHNY-26DEC05-B67.5",
-       "label": "67\u00b0 to 68\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "NO",
-         "contracts": 1
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHNY-26DEC05-B69.5",
-       "label": "69\u00b0 to 70\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 28
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHNY-26DEC05-B71.5",
-       "label": "71\u00b0 to 72\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 60
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHNY-26DEC05-T72",
-       "label": "73\u00b0 or above",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 60
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "event": "KXHIGHNY-26DEC04",
-     "date": "2026-12-04",
-     "when": "today",
-     "brackets": [
-      {
-       "market": "KXHIGHNY-26DEC04-T56",
-       "label": "55\u00b0 or below",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 14
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHNY-26DEC04-B56.5",
-       "label": "56\u00b0 to 57\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 62
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHNY-26DEC04-B58.5",
-       "label": "58\u00b0 to 59\u00b0",
-       "holders": [
-        {
-         "trader": "grin.pass",
-         "side": "NO",
-         "contracts": 1
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHNY-26DEC04-B60.5",
-       "label": "60\u00b0 to 61\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHNY-26DEC04-B62.5",
-       "label": "62\u00b0 to 63\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 60
-        },
-        {
-         "trader": "voxindie",
-         "side": "NO",
-         "contracts": 194
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHNY-26DEC04-T63",
-       "label": "64\u00b0 or above",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 60
-        }
-       ]
-      }
-     ]
     }
    ]
   },
@@ -542,7 +524,7 @@
     {
      "event": "KXHIGHCHI-26DEC05",
      "date": "2026-12-05",
-     "when": "tomorrow",
+     "when": "today",
      "brackets": [
       {
        "market": "KXHIGHCHI-26DEC05-T52",
@@ -573,14 +555,20 @@
         {
          "trader": "mpgent",
          "side": "YES",
-         "contracts": 1
+         "contracts": 3
         }
        ]
       },
       {
        "market": "KXHIGHCHI-26DEC05-B56.5",
        "label": "56\u00b0 to 57\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "NO",
+         "contracts": 1
+        }
+       ]
       },
       {
        "market": "KXHIGHCHI-26DEC05-B58.5",
@@ -603,7 +591,7 @@
     {
      "event": "KXHIGHCHI-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHCHI-26DEC04-T58",
@@ -613,13 +601,7 @@
       {
        "market": "KXHIGHCHI-26DEC04-B58.5",
        "label": "58\u00b0 to 59\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 15
-        }
-       ]
+       "holders": []
       },
       {
        "market": "KXHIGHCHI-26DEC04-B60.5",
@@ -679,13 +661,362 @@
     }
    ]
   },
+  "KXHIGHDEN": {
+   "city": "Denver",
+   "events": [
+    {
+     "event": "KXHIGHDEN-26DEC05",
+     "date": "2026-12-05",
+     "when": "today",
+     "brackets": [
+      {
+       "market": "KXHIGHDEN-26DEC05-T37",
+       "label": "36\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHDEN-26DEC05-B37.5",
+       "label": "37\u00b0 to 38\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "NO",
+         "contracts": 1
+        },
+        {
+         "trader": "tv.tilda",
+         "side": "YES",
+         "contracts": 4
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHDEN-26DEC05-B39.5",
+       "label": "39\u00b0 to 40\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "NO",
+         "contracts": 1
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHDEN-26DEC05-B41.5",
+       "label": "41\u00b0 to 42\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 1
+        },
+        {
+         "trader": "tv.tilda",
+         "side": "YES",
+         "contracts": 5
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHDEN-26DEC05-B43.5",
+       "label": "43\u00b0 to 44\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHDEN-26DEC05-T44",
+       "label": "45\u00b0 or above",
+       "holders": []
+      }
+     ]
+    },
+    {
+     "event": "KXHIGHDEN-26DEC04",
+     "date": "2026-12-04",
+     "when": "settling",
+     "brackets": [
+      {
+       "market": "KXHIGHDEN-26DEC04-T44",
+       "label": "43\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHDEN-26DEC04-B44.5",
+       "label": "44\u00b0 to 45\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHDEN-26DEC04-B46.5",
+       "label": "46\u00b0 to 47\u00b0",
+       "holders": [
+        {
+         "trader": "tv.tilda",
+         "side": "YES",
+         "contracts": 3
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHDEN-26DEC04-B48.5",
+       "label": "48\u00b0 to 49\u00b0",
+       "holders": [
+        {
+         "trader": "tv.tilda",
+         "side": "YES",
+         "contracts": 1
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHDEN-26DEC04-B50.5",
+       "label": "50\u00b0 to 51\u00b0",
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 130
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHDEN-26DEC04-T51",
+       "label": "52\u00b0 or above",
+       "holders": [
+        {
+         "trader": "tv.tilda",
+         "side": "YES",
+         "contracts": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "KXHIGHTBOS": {
+   "city": "Boston",
+   "events": [
+    {
+     "event": "KXHIGHTBOS-26DEC05",
+     "date": "2026-12-05",
+     "when": "today",
+     "brackets": [
+      {
+       "market": "KXHIGHTBOS-26DEC05-T60",
+       "label": "59\u00b0 or below",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 2
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHTBOS-26DEC05-B60.5",
+       "label": "60\u00b0 to 61\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTBOS-26DEC05-B62.5",
+       "label": "62\u00b0 to 63\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "NO",
+         "contracts": 1
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHTBOS-26DEC05-B64.5",
+       "label": "64\u00b0 to 65\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTBOS-26DEC05-B66.5",
+       "label": "66\u00b0 to 67\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTBOS-26DEC05-T67",
+       "label": "68\u00b0 or above",
+       "holders": []
+      }
+     ]
+    },
+    {
+     "event": "KXHIGHTBOS-26DEC04",
+     "date": "2026-12-04",
+     "when": "settling",
+     "brackets": [
+      {
+       "market": "KXHIGHTBOS-26DEC04-T50",
+       "label": "49\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTBOS-26DEC04-B50.5",
+       "label": "50\u00b0 to 51\u00b0",
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 130
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHTBOS-26DEC04-B52.5",
+       "label": "52\u00b0 to 53\u00b0",
+       "holders": [
+        {
+         "trader": "grin.pass",
+         "side": "NO",
+         "contracts": 8
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHTBOS-26DEC04-B54.5",
+       "label": "54\u00b0 to 55\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTBOS-26DEC04-B56.5",
+       "label": "56\u00b0 to 57\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTBOS-26DEC04-T57",
+       "label": "58\u00b0 or above",
+       "holders": []
+      }
+     ]
+    }
+   ]
+  },
+  "KXHIGHPHIL": {
+   "city": "Philadelphia",
+   "events": [
+    {
+     "event": "KXHIGHPHIL-26DEC05",
+     "date": "2026-12-05",
+     "when": "today",
+     "brackets": [
+      {
+       "market": "KXHIGHPHIL-26DEC05-T68",
+       "label": "67\u00b0 or below",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "NO",
+         "contracts": 1
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHPHIL-26DEC05-B68.5",
+       "label": "68\u00b0 to 69\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 1
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHPHIL-26DEC05-B70.5",
+       "label": "70\u00b0 to 71\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHPHIL-26DEC05-B72.5",
+       "label": "72\u00b0 to 73\u00b0",
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 106
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHPHIL-26DEC05-B74.5",
+       "label": "74\u00b0 to 75\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHPHIL-26DEC05-T75",
+       "label": "76\u00b0 or above",
+       "holders": []
+      }
+     ]
+    },
+    {
+     "event": "KXHIGHPHIL-26DEC04",
+     "date": "2026-12-04",
+     "when": "settling",
+     "brackets": [
+      {
+       "market": "KXHIGHPHIL-26DEC04-T58",
+       "label": "57\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHPHIL-26DEC04-B58.5",
+       "label": "58\u00b0 to 59\u00b0",
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 130
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHPHIL-26DEC04-B60.5",
+       "label": "60\u00b0 to 61\u00b0",
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 130
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHPHIL-26DEC04-B62.5",
+       "label": "62\u00b0 to 63\u00b0",
+       "holders": [
+        {
+         "trader": "grin.pass",
+         "side": "NO",
+         "contracts": 25
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHPHIL-26DEC04-B64.5",
+       "label": "64\u00b0 to 65\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHPHIL-26DEC04-T65",
+       "label": "66\u00b0 or above",
+       "holders": []
+      }
+     ]
+    }
+   ]
+  },
   "KXHIGHTDAL": {
    "city": "Dallas",
    "events": [
     {
      "event": "KXHIGHTDAL-26DEC05",
      "date": "2026-12-05",
-     "when": "tomorrow",
+     "when": "today",
      "brackets": [
       {
        "market": "KXHIGHTDAL-26DEC05-T73",
@@ -705,13 +1036,7 @@
       {
        "market": "KXHIGHTDAL-26DEC05-B77.5",
        "label": "77\u00b0 to 78\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "NO",
-         "contracts": 1
-        }
-       ]
+       "holders": []
       },
       {
        "market": "KXHIGHTDAL-26DEC05-B79.5",
@@ -720,7 +1045,7 @@
         {
          "trader": "mpgent",
          "side": "NO",
-         "contracts": 3
+         "contracts": 1
         }
        ]
       },
@@ -730,7 +1055,7 @@
        "holders": [
         {
          "trader": "mpgent",
-         "side": "YES",
+         "side": "NO",
          "contracts": 1
         }
        ]
@@ -740,7 +1065,7 @@
     {
      "event": "KXHIGHTDAL-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTDAL-26DEC04-T74",
@@ -788,17 +1113,27 @@
     }
    ]
   },
-  "KXHIGHTBOS": {
-   "city": "Boston",
+  "KXHIGHTHOU": {
+   "city": "Houston",
    "events": [
     {
-     "event": "KXHIGHTBOS-26DEC05",
+     "event": "KXHIGHTHOU-26DEC05",
      "date": "2026-12-05",
-     "when": "tomorrow",
+     "when": "today",
      "brackets": [
       {
-       "market": "KXHIGHTBOS-26DEC05-T60",
-       "label": "59\u00b0 or below",
+       "market": "KXHIGHTHOU-26DEC05-T79",
+       "label": "78\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTHOU-26DEC05-B79.5",
+       "label": "79\u00b0 to 80\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTHOU-26DEC05-B81.5",
+       "label": "81\u00b0 to 82\u00b0",
        "holders": [
         {
          "trader": "mpgent",
@@ -808,8 +1143,8 @@
        ]
       },
       {
-       "market": "KXHIGHTBOS-26DEC05-B60.5",
-       "label": "60\u00b0 to 61\u00b0",
+       "market": "KXHIGHTHOU-26DEC05-B83.5",
+       "label": "83\u00b0 to 84\u00b0",
        "holders": [
         {
          "trader": "mpgent",
@@ -819,83 +1154,56 @@
        ]
       },
       {
-       "market": "KXHIGHTBOS-26DEC05-B62.5",
-       "label": "62\u00b0 to 63\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "NO",
-         "contracts": 1
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHTBOS-26DEC05-B64.5",
-       "label": "64\u00b0 to 65\u00b0",
+       "market": "KXHIGHTHOU-26DEC05-B85.5",
+       "label": "85\u00b0 to 86\u00b0",
        "holders": []
       },
       {
-       "market": "KXHIGHTBOS-26DEC05-B66.5",
-       "label": "66\u00b0 to 67\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTBOS-26DEC05-T67",
-       "label": "68\u00b0 or above",
+       "market": "KXHIGHTHOU-26DEC05-T86",
+       "label": "87\u00b0 or above",
        "holders": []
       }
      ]
     },
     {
-     "event": "KXHIGHTBOS-26DEC04",
+     "event": "KXHIGHTHOU-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
-       "market": "KXHIGHTBOS-26DEC04-T50",
-       "label": "49\u00b0 or below",
+       "market": "KXHIGHTHOU-26DEC04-T79",
+       "label": "78\u00b0 or below",
        "holders": []
       },
       {
-       "market": "KXHIGHTBOS-26DEC04-B50.5",
-       "label": "50\u00b0 to 51\u00b0",
+       "market": "KXHIGHTHOU-26DEC04-B79.5",
+       "label": "79\u00b0 to 80\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTHOU-26DEC04-B81.5",
+       "label": "81\u00b0 to 82\u00b0",
        "holders": [
         {
-         "trader": "deadprogrammer",
+         "trader": "tv.tilda",
          "side": "YES",
-         "contracts": 130
+         "contracts": 4
         }
        ]
       },
       {
-       "market": "KXHIGHTBOS-26DEC04-B52.5",
-       "label": "52\u00b0 to 53\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 10
-        },
-        {
-         "trader": "grin.pass",
-         "side": "NO",
-         "contracts": 8
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHTBOS-26DEC04-B54.5",
-       "label": "54\u00b0 to 55\u00b0",
+       "market": "KXHIGHTHOU-26DEC04-B83.5",
+       "label": "83\u00b0 to 84\u00b0",
        "holders": []
       },
       {
-       "market": "KXHIGHTBOS-26DEC04-B56.5",
-       "label": "56\u00b0 to 57\u00b0",
+       "market": "KXHIGHTHOU-26DEC04-B85.5",
+       "label": "85\u00b0 to 86\u00b0",
        "holders": []
       },
       {
-       "market": "KXHIGHTBOS-26DEC04-T57",
-       "label": "58\u00b0 or above",
+       "market": "KXHIGHTHOU-26DEC04-T86",
+       "label": "87\u00b0 or above",
        "holders": []
       }
      ]
@@ -908,7 +1216,7 @@
     {
      "event": "KXHIGHAUS-26DEC05",
      "date": "2026-12-05",
-     "when": "tomorrow",
+     "when": "today",
      "brackets": [
       {
        "market": "KXHIGHAUS-26DEC05-T81",
@@ -940,13 +1248,7 @@
       {
        "market": "KXHIGHAUS-26DEC05-B85.5",
        "label": "85\u00b0 to 86\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "NO",
-         "contracts": 1
-        }
-       ]
+       "holders": []
       },
       {
        "market": "KXHIGHAUS-26DEC05-B87.5",
@@ -963,7 +1265,7 @@
     {
      "event": "KXHIGHAUS-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHAUS-26DEC04-T80",
@@ -1022,278 +1324,13 @@
     }
    ]
   },
-  "KXHIGHPHIL": {
-   "city": "Philadelphia",
-   "events": [
-    {
-     "event": "KXHIGHPHIL-26DEC05",
-     "date": "2026-12-05",
-     "when": "tomorrow",
-     "brackets": [
-      {
-       "market": "KXHIGHPHIL-26DEC05-T68",
-       "label": "67\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC05-B68.5",
-       "label": "68\u00b0 to 69\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 1
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC05-B70.5",
-       "label": "70\u00b0 to 71\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "NO",
-         "contracts": 1
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC05-B72.5",
-       "label": "72\u00b0 to 73\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 90
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC05-B74.5",
-       "label": "74\u00b0 to 75\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC05-T75",
-       "label": "76\u00b0 or above",
-       "holders": []
-      }
-     ]
-    },
-    {
-     "event": "KXHIGHPHIL-26DEC04",
-     "date": "2026-12-04",
-     "when": "today",
-     "brackets": [
-      {
-       "market": "KXHIGHPHIL-26DEC04-T58",
-       "label": "57\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC04-B58.5",
-       "label": "58\u00b0 to 59\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 130
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC04-B60.5",
-       "label": "60\u00b0 to 61\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 130
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC04-B62.5",
-       "label": "62\u00b0 to 63\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 13
-        },
-        {
-         "trader": "grin.pass",
-         "side": "NO",
-         "contracts": 25
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC04-B64.5",
-       "label": "64\u00b0 to 65\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC04-T65",
-       "label": "66\u00b0 or above",
-       "holders": []
-      }
-     ]
-    },
-    {
-     "event": "KXHIGHPHIL-26DEC03",
-     "date": "2026-12-03",
-     "when": "settling",
-     "brackets": [
-      {
-       "market": "KXHIGHPHIL-26DEC03-T55",
-       "label": "54\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC03-B55.5",
-       "label": "55\u00b0 to 56\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC03-B57.5",
-       "label": "57\u00b0 to 58\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC03-B59.5",
-       "label": "59\u00b0 to 60\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC03-B61.5",
-       "label": "61\u00b0 to 62\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHPHIL-26DEC03-T62",
-       "label": "63\u00b0 or above",
-       "holders": []
-      }
-     ]
-    }
-   ]
-  },
-  "KXHIGHTPHX": {
-   "city": "Phoenix",
-   "events": [
-    {
-     "event": "KXHIGHTPHX-26DEC05",
-     "date": "2026-12-05",
-     "when": "tomorrow",
-     "brackets": [
-      {
-       "market": "KXHIGHTPHX-26DEC05-T60",
-       "label": "59\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTPHX-26DEC05-B60.5",
-       "label": "60\u00b0 to 61\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTPHX-26DEC05-B62.5",
-       "label": "62\u00b0 to 63\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTPHX-26DEC05-B64.5",
-       "label": "64\u00b0 to 65\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 1
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHTPHX-26DEC05-B66.5",
-       "label": "66\u00b0 to 67\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "NO",
-         "contracts": 1
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHTPHX-26DEC05-T67",
-       "label": "68\u00b0 or above",
-       "holders": []
-      }
-     ]
-    },
-    {
-     "event": "KXHIGHTPHX-26DEC04",
-     "date": "2026-12-04",
-     "when": "today",
-     "brackets": [
-      {
-       "market": "KXHIGHTPHX-26DEC04-T64",
-       "label": "63\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTPHX-26DEC04-B64.5",
-       "label": "64\u00b0 to 65\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTPHX-26DEC04-B66.5",
-       "label": "66\u00b0 to 67\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTPHX-26DEC04-B68.5",
-       "label": "68\u00b0 to 69\u00b0",
-       "holders": [
-        {
-         "trader": "mpgent",
-         "side": "YES",
-         "contracts": 1
-        },
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 130
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHTPHX-26DEC04-B70.5",
-       "label": "70\u00b0 to 71\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 130
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHTPHX-26DEC04-T71",
-       "label": "72\u00b0 or above",
-       "holders": []
-      }
-     ]
-    }
-   ]
-  },
   "KXHIGHTATL": {
    "city": "Atlanta",
    "events": [
     {
      "event": "KXHIGHTATL-26DEC05",
      "date": "2026-12-05",
-     "when": "tomorrow",
+     "when": "today",
      "brackets": [
       {
        "market": "KXHIGHTATL-26DEC05-T73",
@@ -1336,17 +1373,12 @@
     {
      "event": "KXHIGHTATL-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTATL-26DEC04-T68",
        "label": "67\u00b0 or below",
        "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 15
-        },
         {
          "trader": "grin.pass",
          "side": "YES",
@@ -1417,7 +1449,7 @@
     {
      "event": "KXHIGHTLV-26DEC05",
      "date": "2026-12-05",
-     "when": "tomorrow",
+     "when": "today",
      "brackets": [
       {
        "market": "KXHIGHTLV-26DEC05-T56",
@@ -1437,7 +1469,13 @@
       {
        "market": "KXHIGHTLV-26DEC05-B60.5",
        "label": "60\u00b0 to 61\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 98
+        }
+       ]
       },
       {
        "market": "KXHIGHTLV-26DEC05-B62.5",
@@ -1446,7 +1484,7 @@
         {
          "trader": "deadprogrammer",
          "side": "YES",
-         "contracts": 122
+         "contracts": 130
         }
        ]
       },
@@ -1460,7 +1498,7 @@
     {
      "event": "KXHIGHTLV-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTLV-26DEC04-T56",
@@ -1480,11 +1518,6 @@
          "trader": "mpgent",
          "side": "YES",
          "contracts": 1
-        },
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 10
         },
         {
          "trader": "grin.pass",
@@ -1524,13 +1557,115 @@
     }
    ]
   },
+  "KXHIGHTPHX": {
+   "city": "Phoenix",
+   "events": [
+    {
+     "event": "KXHIGHTPHX-26DEC05",
+     "date": "2026-12-05",
+     "when": "today",
+     "brackets": [
+      {
+       "market": "KXHIGHTPHX-26DEC05-T60",
+       "label": "59\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTPHX-26DEC05-B60.5",
+       "label": "60\u00b0 to 61\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTPHX-26DEC05-B62.5",
+       "label": "62\u00b0 to 63\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTPHX-26DEC05-B64.5",
+       "label": "64\u00b0 to 65\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTPHX-26DEC05-B66.5",
+       "label": "66\u00b0 to 67\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "NO",
+         "contracts": 1
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHTPHX-26DEC05-T67",
+       "label": "68\u00b0 or above",
+       "holders": []
+      }
+     ]
+    },
+    {
+     "event": "KXHIGHTPHX-26DEC04",
+     "date": "2026-12-04",
+     "when": "settling",
+     "brackets": [
+      {
+       "market": "KXHIGHTPHX-26DEC04-T64",
+       "label": "63\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTPHX-26DEC04-B64.5",
+       "label": "64\u00b0 to 65\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTPHX-26DEC04-B66.5",
+       "label": "66\u00b0 to 67\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTPHX-26DEC04-B68.5",
+       "label": "68\u00b0 to 69\u00b0",
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 1
+        },
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 130
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHTPHX-26DEC04-B70.5",
+       "label": "70\u00b0 to 71\u00b0",
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 130
+        }
+       ]
+      },
+      {
+       "market": "KXHIGHTPHX-26DEC04-T71",
+       "label": "72\u00b0 or above",
+       "holders": []
+      }
+     ]
+    }
+   ]
+  },
   "KXHIGHTSATX": {
    "city": "San Antonio",
    "events": [
     {
      "event": "KXHIGHTSATX-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTSATX-26DEC04-T80",
@@ -1550,11 +1685,6 @@
          "trader": "mpgent",
          "side": "YES",
          "contracts": 1
-        },
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 11
         },
         {
          "trader": "miamisubc",
@@ -1588,54 +1718,80 @@
     }
    ]
   },
-  "KXHIGHDEN": {
-   "city": "Denver",
+  "KXHIGHTSFO": {
+   "city": "San Francisco",
    "events": [
     {
-     "event": "KXHIGHDEN-26DEC04",
-     "date": "2026-12-04",
+     "event": "KXHIGHTSFO-26DEC05",
+     "date": "2026-12-05",
      "when": "today",
      "brackets": [
       {
-       "market": "KXHIGHDEN-26DEC04-T44",
-       "label": "43\u00b0 or below",
+       "market": "KXHIGHTSFO-26DEC05-T56",
+       "label": "55\u00b0 or below",
        "holders": []
       },
       {
-       "market": "KXHIGHDEN-26DEC04-B44.5",
-       "label": "44\u00b0 to 45\u00b0",
+       "market": "KXHIGHTSFO-26DEC05-B56.5",
+       "label": "56\u00b0 to 57\u00b0",
        "holders": []
       },
       {
-       "market": "KXHIGHDEN-26DEC04-B46.5",
-       "label": "46\u00b0 to 47\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 10
-        },
-        {
-         "trader": "tv.tilda",
-         "side": "YES",
-         "contracts": 3
-        }
-       ]
+       "market": "KXHIGHTSFO-26DEC05-B58.5",
+       "label": "58\u00b0 to 59\u00b0",
+       "holders": []
       },
       {
-       "market": "KXHIGHDEN-26DEC04-B48.5",
-       "label": "48\u00b0 to 49\u00b0",
+       "market": "KXHIGHTSFO-26DEC05-B60.5",
+       "label": "60\u00b0 to 61\u00b0",
        "holders": [
         {
-         "trader": "tv.tilda",
-         "side": "YES",
+         "trader": "mpgent",
+         "side": "NO",
          "contracts": 1
         }
        ]
       },
       {
-       "market": "KXHIGHDEN-26DEC04-B50.5",
-       "label": "50\u00b0 to 51\u00b0",
+       "market": "KXHIGHTSFO-26DEC05-B62.5",
+       "label": "62\u00b0 to 63\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTSFO-26DEC05-T63",
+       "label": "64\u00b0 or above",
+       "holders": []
+      }
+     ]
+    },
+    {
+     "event": "KXHIGHTSFO-26DEC04",
+     "date": "2026-12-04",
+     "when": "settling",
+     "brackets": [
+      {
+       "market": "KXHIGHTSFO-26DEC04-T57",
+       "label": "56\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTSFO-26DEC04-B57.5",
+       "label": "57\u00b0 to 58\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTSFO-26DEC04-B59.5",
+       "label": "59\u00b0 to 60\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTSFO-26DEC04-B61.5",
+       "label": "61\u00b0 to 62\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTSFO-26DEC04-B63.5",
+       "label": "63\u00b0 to 64\u00b0",
        "holders": [
         {
          "trader": "deadprogrammer",
@@ -1645,136 +1801,8 @@
        ]
       },
       {
-       "market": "KXHIGHDEN-26DEC04-T51",
-       "label": "52\u00b0 or above",
-       "holders": [
-        {
-         "trader": "tv.tilda",
-         "side": "YES",
-         "contracts": 5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "event": "KXHIGHDEN-26DEC03",
-     "date": "2026-12-03",
-     "when": "settling",
-     "brackets": [
-      {
-       "market": "KXHIGHDEN-26DEC03-T41",
-       "label": "40\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHDEN-26DEC03-B41.5",
-       "label": "41\u00b0 to 42\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHDEN-26DEC03-B43.5",
-       "label": "43\u00b0 to 44\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHDEN-26DEC03-B45.5",
-       "label": "45\u00b0 to 46\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHDEN-26DEC03-B47.5",
-       "label": "47\u00b0 to 48\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHDEN-26DEC03-T48",
-       "label": "49\u00b0 or above",
-       "holders": []
-      }
-     ]
-    }
-   ]
-  },
-  "KXHIGHTHOU": {
-   "city": "Houston",
-   "events": [
-    {
-     "event": "KXHIGHTHOU-26DEC05",
-     "date": "2026-12-05",
-     "when": "tomorrow",
-     "brackets": [
-      {
-       "market": "KXHIGHTHOU-26DEC05-T79",
-       "label": "78\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTHOU-26DEC05-B79.5",
-       "label": "79\u00b0 to 80\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTHOU-26DEC05-B81.5",
-       "label": "81\u00b0 to 82\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTHOU-26DEC05-B83.5",
-       "label": "83\u00b0 to 84\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTHOU-26DEC05-B85.5",
-       "label": "85\u00b0 to 86\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTHOU-26DEC05-T86",
-       "label": "87\u00b0 or above",
-       "holders": []
-      }
-     ]
-    },
-    {
-     "event": "KXHIGHTHOU-26DEC04",
-     "date": "2026-12-04",
-     "when": "today",
-     "brackets": [
-      {
-       "market": "KXHIGHTHOU-26DEC04-T79",
-       "label": "78\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTHOU-26DEC04-B79.5",
-       "label": "79\u00b0 to 80\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTHOU-26DEC04-B81.5",
-       "label": "81\u00b0 to 82\u00b0",
-       "holders": [
-        {
-         "trader": "tv.tilda",
-         "side": "YES",
-         "contracts": 4
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHTHOU-26DEC04-B83.5",
-       "label": "83\u00b0 to 84\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTHOU-26DEC04-B85.5",
-       "label": "85\u00b0 to 86\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTHOU-26DEC04-T86",
-       "label": "87\u00b0 or above",
+       "market": "KXHIGHTSFO-26DEC04-T64",
+       "label": "65\u00b0 or above",
        "holders": []
       }
      ]
@@ -1787,7 +1815,7 @@
     {
      "event": "KXHIGHTSEA-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTSEA-26DEC04-T46",
@@ -1835,61 +1863,13 @@
     }
    ]
   },
-  "KXHIGHTSFO": {
-   "city": "San Francisco",
-   "events": [
-    {
-     "event": "KXHIGHTSFO-26DEC04",
-     "date": "2026-12-04",
-     "when": "today",
-     "brackets": [
-      {
-       "market": "KXHIGHTSFO-26DEC04-T57",
-       "label": "56\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTSFO-26DEC04-B57.5",
-       "label": "57\u00b0 to 58\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTSFO-26DEC04-B59.5",
-       "label": "59\u00b0 to 60\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTSFO-26DEC04-B61.5",
-       "label": "61\u00b0 to 62\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTSFO-26DEC04-B63.5",
-       "label": "63\u00b0 to 64\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 130
-        }
-       ]
-      },
-      {
-       "market": "KXHIGHTSFO-26DEC04-T64",
-       "label": "65\u00b0 or above",
-       "holders": []
-      }
-     ]
-    }
-   ]
-  },
   "KXHIGHTMIN": {
    "city": "Minneapolis",
    "events": [
     {
      "event": "KXHIGHTMIN-26DEC05",
      "date": "2026-12-05",
-     "when": "tomorrow",
+     "when": "today",
      "brackets": [
       {
        "market": "KXHIGHTMIN-26DEC05-T44",
@@ -1909,7 +1889,13 @@
       {
        "market": "KXHIGHTMIN-26DEC05-B48.5",
        "label": "48\u00b0 to 49\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 48
+        }
+       ]
       },
       {
        "market": "KXHIGHTMIN-26DEC05-B50.5",
@@ -1918,7 +1904,7 @@
         {
          "trader": "deadprogrammer",
          "side": "YES",
-         "contracts": 11
+         "contracts": 58
         }
        ]
       },
@@ -1932,7 +1918,7 @@
     {
      "event": "KXHIGHTMIN-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTMIN-26DEC04-T46",
@@ -1992,7 +1978,7 @@
     {
      "event": "KXHIGHTNOLA-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTNOLA-26DEC04-T76",
@@ -2024,13 +2010,7 @@
       {
        "market": "KXHIGHTNOLA-26DEC04-B80.5",
        "label": "80\u00b0 to 81\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 10
-        }
-       ]
+       "holders": []
       },
       {
        "market": "KXHIGHTNOLA-26DEC04-B82.5",
@@ -2052,7 +2032,7 @@
     {
      "event": "KXHIGHTOKC-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTOKC-26DEC04-T61",
@@ -2106,7 +2086,7 @@
     {
      "event": "KXHIGHTSAN-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTSAN-26DEC04-T64",
@@ -2160,7 +2140,7 @@
     {
      "event": "KXHIGHTDC-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTDC-26DEC04-T58",
@@ -2170,13 +2150,7 @@
       {
        "market": "KXHIGHTDC-26DEC04-B58.5",
        "label": "58\u00b0 to 59\u00b0",
-       "holders": [
-        {
-         "trader": "deadprogrammer",
-         "side": "YES",
-         "contracts": 10
-        }
-       ]
+       "holders": []
       },
       {
        "market": "KXHIGHTDC-26DEC04-B60.5",
@@ -2219,7 +2193,7 @@
     {
      "event": "KXHIGHTEWR-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTEWR-26DEC04-T57",
@@ -2267,7 +2241,7 @@
     {
      "event": "KXHIGHTTTN-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTTTN-26DEC04-T56",
@@ -2313,9 +2287,46 @@
    "city": "Louisville",
    "events": [
     {
+     "event": "KXHIGHTSDF-26DEC05",
+     "date": "2026-12-05",
+     "when": "today",
+     "brackets": [
+      {
+       "market": "KXHIGHTSDF-26DEC05-T65",
+       "label": "64\u00b0 or below",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTSDF-26DEC05-B65.5",
+       "label": "65\u00b0 to 66\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTSDF-26DEC05-B67.5",
+       "label": "67\u00b0 to 68\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTSDF-26DEC05-B69.5",
+       "label": "69\u00b0 to 70\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTSDF-26DEC05-B71.5",
+       "label": "71\u00b0 to 72\u00b0",
+       "holders": []
+      },
+      {
+       "market": "KXHIGHTSDF-26DEC05-T72",
+       "label": "73\u00b0 or above",
+       "holders": []
+      }
+     ]
+    },
+    {
      "event": "KXHIGHTSDF-26DEC04",
      "date": "2026-12-04",
-     "when": "today",
+     "when": "settling",
      "brackets": [
       {
        "market": "KXHIGHTSDF-26DEC04-T67",
@@ -2345,43 +2356,6 @@
       {
        "market": "KXHIGHTSDF-26DEC04-T74",
        "label": "75\u00b0 or above",
-       "holders": []
-      }
-     ]
-    },
-    {
-     "event": "KXHIGHTSDF-26DEC03",
-     "date": "2026-12-03",
-     "when": "settling",
-     "brackets": [
-      {
-       "market": "KXHIGHTSDF-26DEC03-T61",
-       "label": "60\u00b0 or below",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTSDF-26DEC03-B61.5",
-       "label": "61\u00b0 to 62\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTSDF-26DEC03-B63.5",
-       "label": "63\u00b0 to 64\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTSDF-26DEC03-B65.5",
-       "label": "65\u00b0 to 66\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTSDF-26DEC03-B67.5",
-       "label": "67\u00b0 to 68\u00b0",
-       "holders": []
-      },
-      {
-       "market": "KXHIGHTSDF-26DEC03-T68",
-       "label": "69\u00b0 or above",
        "holders": []
       }
      ]
