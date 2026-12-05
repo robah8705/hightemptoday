@@ -946,7 +946,11 @@ async function watchSubscribe() {
 function render() { renderHeader(); renderCurve(); renderClock(); renderSpaghetti(); renderOdds(); renderModels(); renderBias(); renderObs(); renderSolar(); renderReleases(); renderCLI(); renderProfile(); renderForecast(); renderDigest(); renderDeskCall(); renderIndex(); const wc = $("watchCityName"); if (wc && S) wc.textContent = S.entry.city; }
 
 function renderHeader() {
-  const tb = $("kalshiTradeBtn"); if (tb) tb.href = `https://kalshi.com/markets/${S.entry.series.toLowerCase()}`;
+  // Deep-link to the day's event page, not the bare series page: on mobile
+  // the Kalshi app intercepts kalshi.com links before the web redirect and
+  // cannot open a bare series path (Dec 5, 2026).
+  const tb = $("kalshiTradeBtn");
+  if (tb) { const et = S.market && S.market.event_ticker; tb.href = `https://kalshi.com/markets/${S.entry.series.toLowerCase()}${et ? "/" + et.toLowerCase() : ""}`; }
   const tz = S.tz, nowE = Date.now() / 1000;
   const d = dayObs(), last = d[d.length - 1], hi = highSoFar();
   const cons = consensus();
@@ -1086,7 +1090,9 @@ function renderProfile() {
   // (Elevation omitted: api.weather.gov's station elevation is unreliable for several of the 24.)
   if (S.lat != null) h += `<div class="kv"><span class="kk">Coordinates</span><span class="vv">${S.lat.toFixed(2)}°, ${S.lon.toFixed(2)}°</span></div>`;
   if (wfo) h += `<div class="kv"><span class="kk">NWS office</span><span class="vv">${wfo}</span></div>`;
-  h += `<div class="kv"><span class="kk">Kalshi market</span><span class="vv"><a href="https://kalshi.com/markets/${e.series.toLowerCase()}" target="_blank" rel="noopener" style="color:var(--accent3)">${e.series}</a></span></div>`;
+  const et2 = S.market && S.market.event_ticker;
+  const kurl = `https://kalshi.com/markets/${e.series.toLowerCase()}${et2 ? "/" + et2.toLowerCase() : ""}`;
+  h += `<div class="kv"><span class="kk">Kalshi market</span><span class="vv"><a href="${kurl}" target="_blank" rel="noopener" style="color:var(--accent3)">${e.series}</a></span></div>`;
   if (TRAPS[e.stid]) h += `<div class="sub" style="margin-top:8px"><b style="color:var(--accent2)">Trap:</b> ${TRAPS[e.stid]}</div>`;
   el.innerHTML = h;
 }
