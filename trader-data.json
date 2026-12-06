@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T23:18:54.436713-05:00",
+ "generated_at": "2026-12-05T23:49:01.204347-05:00",
  "roster_tracked": 15,
  "traders": {
   "tempChecker73": {
@@ -963,7 +963,7 @@
         {
          "trader": "mpgent",
          "side": "NO",
-         "contracts": 3
+         "contracts": 4
         },
         {
          "trader": "great.heron",
@@ -1098,7 +1098,7 @@
         {
          "trader": "mpgent",
          "side": "YES",
-         "contracts": 1
+         "contracts": 2
         }
        ]
       },
