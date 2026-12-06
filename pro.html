@@ -290,6 +290,12 @@ h1 sup{font-family:'DM Mono',monospace;font-size:13px;letter-spacing:1px;color:v
     </div>
   </div>
 
+  <div class="panel" id="rainPanel" style="margin-bottom:12px">
+    <h2>Precipitation — Kalshi Rain Market <span class="chip dead" id="rainChip" style="display:none"></span> <span class="tag" id="rainTag"></span></h2>
+    <div class="sub" id="rainSub">Loading the rain market…</div>
+    <div id="rainBody"></div>
+  </div>
+
   <div class="grid eq">
     <div class="panel">
       <h2>Recent Observations <span class="tag" id="obsTag"></span></h2>
@@ -602,9 +608,10 @@ async function loadCity(entry) {
   loadDigest();
   const xvP = loadXvenue(entry.stid);
   const idxP = loadIndex(entry);
+  const rainP = loadRain(entry);
 
   if (!NBM) { try { NBM = await jget("nbm-data.json"); S.nbm = NBM.stations[entry.stid]; } catch (e) { } }
-  await Promise.allSettled([obsP, iemP, nwsP, mktP, xvP, idxP]);
+  await Promise.allSettled([obsP, iemP, nwsP, mktP, xvP, idxP, rainP]);
   render();
   // models may land after first paint
   const iv = setInterval(() => { if (S.modelsDone) { renderModels(); renderHeader(); renderCurve(); renderSpaghetti(); renderDeskCall(); clearInterval(iv); } }, 600);
@@ -655,6 +662,77 @@ async function loadIndex(entry) {
     S.index = { region, day, idx };
     renderIndex();
   } catch (e) { if (S && S.entry.stid === entry.stid) { S.index = null; renderIndex(); } }
+}
+
+// Precipitation panel: today's Kalshi rain market (KXRAIN), the models'
+// rain consensus, and the precip the station has actually recorded. Data:
+// /.netlify/functions/rain (market + IEM ASOS accumulation) plus the same
+// pro-models forecast the rest of the page uses. Self-rendering, in the
+// loadXvenue pattern; display only — no desk call.
+async function loadRain(entry) {
+  const chip = $("rainChip"), sub = $("rainSub"), body = $("rainBody"), tag = $("rainTag");
+  if (!chip) return;
+  chip.style.display = "none"; tag.textContent = ""; body.innerHTML = "";
+  sub.textContent = "Loading the rain market…";
+  try {
+    const d = await jget(`/.netlify/functions/rain?stid=${entry.stid}`);
+    if (!S || S.entry.stid !== entry.stid) return;
+    if (d.error) { sub.textContent = "Rain feed unavailable right now. No stale numbers are shown."; return; }
+    if (!d.code) { sub.textContent = "Kalshi doesn't list a daily rain market for this city — Phoenix isn't in the KXRAIN city list."; return; }
+    const t = d.market && d.market.today, tm = d.market && d.market.tomorrow, o = d.obs;
+    chip.style.display = "";
+    if (o && o.measurable) { chip.className = "chip ok"; chip.textContent = "MEASURABLE RAIN RECORDED"; }
+    else if (o && o.trace) { chip.className = "chip warn"; chip.textContent = "TRACE WATCH"; }
+    else if (o) { chip.className = "chip dead"; chip.textContent = "DRY SO FAR"; }
+    else chip.style.display = "none";
+    tag.textContent = (t && t.cli) || "";
+    const cents = v => v == null ? "—" : `${Math.round(v * 100)}¢`;
+    const qty = v => v == null ? "—" : Math.round(v).toLocaleString("en-US");
+    let h = "";
+    if (t) h += `<div class="kv"><span class="kk">Market today (YES)</span><span class="vv">${cents(t.yesBid)} bid / ${cents(t.yesAsk)} ask · ${qty(t.vol24)} contracts in 24h</span></div>`;
+    // Model consensus for the climate day: median of the four models'
+    // peak hourly rain chance and total expected precip (QPF).
+    let modelTxt = "";
+    try {
+      const meta = await jget(`/.netlify/functions/pro-nws?mode=meta&stid=${entry.stid}`);
+      if (meta && meta.lat != null) {
+        const fc = await jget(`/.netlify/functions/pro-models?mode=forecast&lat=${meta.lat}&lon=${meta.lon}&tz=${encodeURIComponent(entry.tz)}`);
+        const H = (fc && fc.hourly) || {}, times = H.time || [];
+        const pops = [], qpf = [];
+        for (const mk of ["gfs_seamless", "ecmwf_ifs025", "icon_seamless", "ncep_hrrr_conus"]) {
+          const P = H["precipitation_probability_" + mk], Q = H["precipitation_" + mk];
+          if (!P && !Q) continue;
+          let mx = null, sum = 0, any = false;
+          for (let i = 0; i < times.length; i++) {
+            if (!times[i].startsWith(d.lstDate)) continue;
+            if (P && P[i] != null) mx = mx == null ? P[i] : Math.max(mx, P[i]);
+            if (Q && Q[i] != null) { sum += Q[i]; any = true; }
+          }
+          if (mx != null) pops.push(mx);
+          if (any) qpf.push(Math.round(sum * 100) / 100);
+        }
+        const med = a => a.length ? a.slice().sort((x, y) => x - y)[Math.floor(a.length / 2)] : null;
+        const mp = med(pops), mq = med(qpf);
+        if (mp != null || mq != null) modelTxt = `${mp != null ? Math.round(mp) + "% chance" : ""}${mp != null && mq != null ? " · " : ""}${mq != null ? mq.toFixed(2) + "\" expected" : ""}`;
+      }
+    } catch (e) { }
+    if (!S || S.entry.stid !== entry.stid) return;
+    if (modelTxt) h += `<div class="kv"><span class="kk">Models today</span><span class="vv">${modelTxt} (median of the four models)</span></div>`;
+    if (o) {
+      const thru = o.through ? new Intl.DateTimeFormat("en-US", { timeZone: entry.tz, hour: "numeric", minute: "2-digit" }).format(new Date(o.through)) : "";
+      h += `<div class="kv"><span class="kk">Observed so far</span><span class="vv">${o.accumIn.toFixed(2)}" at the station${thru ? ` · through ${thru}` : ""}${o.trace && !o.measurable ? " · trace reported" : ""}</span></div>`;
+    } else {
+      h += `<div class="kv"><span class="kk">Observed so far</span><span class="vv">unavailable right now</span></div>`;
+    }
+    if (t) h += `<div class="kv"><span class="kk">Settlement</span><span class="vv">The Weather Company's published value for ${t.cli || "the named station"} — strictly over 0.00" is YES; a trace counts as NO. The climate day runs on local standard time.</span></div>`;
+    if (tm) h += `<div class="kv"><span class="kk">Tomorrow's market</span><span class="vv">YES ${cents(tm.yesBid)} / ${cents(tm.yesAsk)}</span></div>`;
+    if (t) h += `<div style="margin-top:10px"><a href="https://kalshi.com/markets/kxrain/${t.event.toLowerCase()}" target="_blank" rel="noopener" style="color:var(--accent3)">Trade on Kalshi ↗</a></div>`;
+    h += `<div class="sub" style="margin-top:8px">Observed accumulation is summed from the station's hourly ASOS reports — a live tell, not the settlement. The market settles on The Weather Company's official total for the station.</div>`;
+    body.innerHTML = h;
+    sub.textContent = "Kalshi's daily rain market for this city, the models' rain consensus, and what the station has actually recorded.";
+  } catch (e) {
+    if (S && S.entry.stid === entry.stid) sub.textContent = "Rain feed unavailable right now. No stale numbers are shown.";
+  }
 }
 
 function renderIndex() {

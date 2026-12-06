@@ -1,5 +1,5 @@
 // pro-models.js — Open-Meteo proxy for the Pro command center.
-// mode=forecast&lat&lon&tz → hourly temperature_2m for GFS / ECMWF IFS /
+// mode=forecast&lat&lon&tz → hourly temperature_2m + precipitation for GFS / ECMWF IFS /
 // ICON / HRRR (2 days). mode=bias&lat&lon&tz → the same models from the
 // historical-forecast API for the last 31 days (the page computes each
 // model's daily-high bias against IEM's observed highs).
@@ -17,7 +17,7 @@ exports.handler = async (event) => {
   if (isNaN(lat) || isNaN(lon)) return { statusCode: 400, body: JSON.stringify({ error: "lat/lon required" }) };
   try {
     if (q.mode === "forecast") {
-      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&hourly=temperature_2m&models=${MODELS}&forecast_days=2&temperature_unit=fahrenheit&timezone=${encodeURIComponent(tz)}`;
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&hourly=temperature_2m,precipitation,precipitation_probability&models=${MODELS}&forecast_days=2&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=${encodeURIComponent(tz)}`;
       const r = await fetch(url, { headers: UA });
       if (!r.ok) throw new Error("Open-Meteo " + r.status);
       const d = await r.json();
