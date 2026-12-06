@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:48:44.659061-05:00",
+ "generated_at": "2026-12-06T12:18:56.645421-05:00",
  "roster_tracked": 15,
  "traders": {
   "tempChecker73": {
@@ -199,7 +199,7 @@
         {
          "trader": "deadprogrammer",
          "side": "YES",
-         "contracts": 2
+         "contracts": 32
         }
        ]
       },
@@ -371,7 +371,7 @@
         {
          "trader": "deadprogrammer",
          "side": "YES",
-         "contracts": 10
+         "contracts": 42
         }
        ]
       },
@@ -437,7 +437,7 @@
         {
          "trader": "deadprogrammer",
          "side": "YES",
-         "contracts": 127
+         "contracts": 130
         }
        ]
       },
@@ -510,7 +510,13 @@
       {
        "market": "KXHIGHCHI-26DEC06-B54.5",
        "label": "54\u00b0 to 55\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 7
+        }
+       ]
       },
       {
        "market": "KXHIGHCHI-26DEC06-B56.5",
@@ -867,6 +873,11 @@
          "trader": "mpgent",
          "side": "YES",
          "contracts": 1
+        },
+        {
+         "trader": "great.heron",
+         "side": "NO",
+         "contracts": 4
         }
        ]
       },
@@ -1314,7 +1325,7 @@
         {
          "trader": "deadprogrammer",
          "side": "YES",
-         "contracts": 130
+         "contracts": 118
         }
        ]
       },
@@ -1423,12 +1434,24 @@
       {
        "market": "KXHIGHTATL-26DEC06-B71.5",
        "label": "71\u00b0 to 72\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "great.heron",
+         "side": "NO",
+         "contracts": 10
+        }
+       ]
       },
       {
        "market": "KXHIGHTATL-26DEC06-B73.5",
        "label": "73\u00b0 to 74\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "great.heron",
+         "side": "YES",
+         "contracts": 10
+        }
+       ]
       },
       {
        "market": "KXHIGHTATL-26DEC06-B75.5",
@@ -1891,7 +1914,13 @@
       {
        "market": "KXHIGHTDC-26DEC06-B57.5",
        "label": "57\u00b0 to 58\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "great.heron",
+         "side": "NO",
+         "contracts": 5
+        }
+       ]
       },
       {
        "market": "KXHIGHTDC-26DEC06-B59.5",
@@ -2069,7 +2098,13 @@
       {
        "market": "KXHIGHTNOLA-26DEC06-B79.5",
        "label": "79\u00b0 to 80\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "deadprogrammer",
+         "side": "YES",
+         "contracts": 10
+        }
+       ]
       },
       {
        "market": "KXHIGHTNOLA-26DEC06-B81.5",
