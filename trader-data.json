@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:10:02.909005-05:00",
+ "generated_at": "2026-12-06T02:00:21.107822-05:00",
  "roster_tracked": 15,
  "traders": {
   "tempChecker73": {
@@ -221,7 +221,13 @@
       {
        "market": "KXHIGHNY-26DEC06-T54",
        "label": "53\u00b0 or below",
-       "holders": []
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 2
+        }
+       ]
       },
       {
        "market": "KXHIGHNY-26DEC06-B54.5",
@@ -405,7 +411,7 @@
         {
          "trader": "mpgent",
          "side": "NO",
-         "contracts": 1
+         "contracts": 2
         }
        ]
       },
@@ -899,7 +905,7 @@
         {
          "trader": "mpgent",
          "side": "NO",
-         "contracts": 5
+         "contracts": 6
         }
        ]
       },
@@ -910,7 +916,7 @@
         {
          "trader": "mpgent",
          "side": "YES",
-         "contracts": 4
+         "contracts": 6
         }
        ]
       },
@@ -1258,7 +1264,7 @@
         {
          "trader": "mpgent",
          "side": "NO",
-         "contracts": 3
+         "contracts": 2
         }
        ]
       },
@@ -1276,7 +1282,13 @@
       {
        "market": "KXHIGHTHOU-26DEC06-B80.5",
        "label": "80\u00b0 to 81\u00b0",
-       "holders": []
+       "holders": [
+        {
+         "trader": "mpgent",
+         "side": "YES",
+         "contracts": 2
+        }
+       ]
       },
       {
        "market": "KXHIGHTHOU-26DEC06-B82.5",
