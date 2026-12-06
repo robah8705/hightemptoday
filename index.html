@@ -1205,6 +1205,19 @@
   .tb-foot { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 13px; color: #8e8ea3; }
   .tb-loading, .tb-empty { color: #8e8ea3; font-size: 14px; padding: 8px 0; }
   @media (max-width: 760px) { .tb-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tb-board { padding: 16px; } }
+  .rb-strip { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px 24px; margin-bottom: 22px; display: none; }
+  .rb-strip-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .rb-strip-title { font-family: 'Bebas Neue', sans-serif; font-size: 21px; letter-spacing: 2px; }
+  .rb-strip-title span { color: var(--cold); }
+  .rb-strip-link { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--accent3); text-decoration: none; letter-spacing: .6px; }
+  .rb-strip-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .rb-chip { font-family: 'DM Mono', monospace; font-size: 11.5px; border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; color: var(--muted); }
+  .rb-chip b { color: var(--text); font-weight: 500; }
+  .rb-chip.wet { border-color: rgba(0,212,170,.45); color: #4fe3c1; }
+  .rb-chip.wet b { color: #4fe3c1; }
+  .rb-chip.trace { border-color: rgba(255,179,64,.45); color: #ffcf7d; }
+  .rb-chip.trace b { color: #ffcf7d; }
+  .rb-strip-foot { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--muted); margin-top: 12px; letter-spacing: .4px; line-height: 1.7; }
 </style>
 </head>
 <body>
@@ -1400,6 +1413,15 @@
       </div>
       <div id="tbBody"><div class="tb-loading">Loading the board…</div></div>
       <div class="tb-foot" id="tbFoot"></div>
+    </div>
+
+    <div class="rb-strip" id="rainStrip">
+      <div class="rb-strip-head">
+        <div class="rb-strip-title">RAIN <span>BOARD</span></div>
+        <a class="rb-strip-link" href="rain.html">FULL RAIN BOARD →</a>
+      </div>
+      <div class="rb-strip-chips" id="rainStripChips"></div>
+      <div class="rb-strip-foot" id="rainStripFoot"></div>
     </div>
 
     <!-- CARDS CONTROLS (Nov 23) -->
@@ -2623,6 +2645,42 @@ function igFollow(){ igClick('popup'); try{ localStorage.setItem('htt_ig_state',
     .catch(() => fetch("trader-data.json", { cache: "no-cache" }).then(r => r.json()))
     .then(j => { TB = j; renderCity(); })
     .catch(() => { $("tbBody").innerHTML = `<div class="tb-empty">The board is between snapshots — check back in a few minutes.</div>`; });
+})();
+</script>
+<script>
+// Rain Board strip: today's recorded precip leaders + trace watches from
+// rain-data.json (same raw-GitHub-first pattern as the Trader Board).
+(function () {
+  var box = document.getElementById("rainStrip");
+  if (!box) return;
+  function load(url, fb) {
+    return fetch(url, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(function (e) { if (fb) return load(fb, null); throw e; });
+  }
+  load("https://raw.githubusercontent.com/robah8705/hightemptoday/main/rain-data.json", "rain-data.json")
+    .then(function (d) {
+      var cents = function (v) { return v == null ? "—" : Math.round(v * 100) + "¢"; };
+      var wet = d.cities.filter(function (c) { return c.obs && c.obs.measurable; })
+        .sort(function (a, b) { return b.obs.accumIn - a.obs.accumIn; });
+      var trace = d.cities.filter(function (c) { return c.obs && c.obs.trace && !c.obs.measurable; })
+        .sort(function (a, b) { return (((b.today || {}).vol24) || 0) - (((a.today || {}).vol24) || 0); });
+      var chips = wet.slice(0, 8).map(function (c) {
+        return "<span class='rb-chip wet'>" + c.city + " <b>" + c.obs.accumIn.toFixed(2) + "\"</b> · YES " + cents((c.today || {}).yesAsk) + "</span>";
+      });
+      chips = chips.concat(trace.slice(0, Math.max(0, 10 - chips.length)).map(function (c) {
+        return "<span class='rb-chip trace'>" + c.city + " <b>TRACE</b> · YES " + cents((c.today || {}).yesAsk) + "</span>";
+      }));
+      if (!chips.length) {
+        chips = ["<span class='rb-chip'>Dry everywhere so far — no station has recorded measurable rain today</span>"];
+      }
+      document.getElementById("rainStripChips").innerHTML = chips.join("");
+      var gen = d.generated_at ? new Date(d.generated_at) : null;
+      document.getElementById("rainStripFoot").textContent =
+        "Kalshi daily rain markets · 38 cities · a trace counts as NO — one measurable hundredth settles YES · settles on The Weather Company's published daily total" +
+        (gen ? " · Snapshot " + gen.toLocaleString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" }) + " ET" : "");
+      box.style.display = "block";
+    })
+    .catch(function () { /* strip stays hidden if the snapshot is unreachable */ });
 })();
 </script>
 </body>

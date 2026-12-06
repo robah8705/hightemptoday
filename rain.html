@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rain Board — Kalshi Daily Rain Markets, All 38 Cities | HighTempToday</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Every Kalshi daily rain market on one board: the YES price, the four-model rain consensus, and the precipitation each station has actually recorded — with the trace rule and the LST clock window explained. A trace counts as NO; one measurable hundredth settles YES.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HighTempToday.com">
+<meta property="og:title" content="Rain Board — Kalshi Daily Rain Markets">
+<meta property="og:description" content="All 38 Kalshi rain cities: market price, model consensus, and observed precipitation at the settlement station. A trace counts as NO.">
+<meta property="og:url" content="https://hightemptoday.com/rain.html">
+<meta property="og:image" content="https://hightemptoday.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rain Board — Kalshi Daily Rain Markets">
+<meta name="twitter:image" content="https://hightemptoday.com/og-image.png">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K96EEV4D9J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-K96EEV4D9J');
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0f;--surface:#111118;--surface2:#16161f;--border:#1e1e2e;--accent:#ff4d1c;--accent2:#ffb340;--accent3:#00d4aa;--text:#e8e8f0;--muted:#6b6b80;--cold:#4da6ff;--hot:#ff4d1c;--warm:#ffb340}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Instrument Sans',sans-serif;min-height:100vh}
+body::before{content:'';position:fixed;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(255,255,255,.015) 39px,rgba(255,255,255,.015) 40px),repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(255,255,255,.015) 39px,rgba(255,255,255,.015) 40px);pointer-events:none;z-index:0}
+nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;border-bottom:1px solid var(--border);background:rgba(10,10,15,.9)}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px}
+.nav-logo span{color:var(--accent)}.nav-mark{width:30px;height:30px;vertical-align:-8px;border-radius:7px}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:500}
+.nav-links a.active{color:var(--accent)}
+.nav-right{display:flex;align-items:center;gap:14px}
+.badge-live{display:flex;align-items:center;gap:6px;font-family:'DM Mono',monospace;font-size:10px;color:var(--accent3);letter-spacing:1px}
+.dot-live{width:7px;height:7px;border-radius:50%;background:var(--accent3)}
+.btn-pro{background:var(--accent);color:#fff;border:none;font-size:12px;font-weight:600;padding:8px 14px;border-radius:7px;cursor:pointer;font-family:'Instrument Sans',sans-serif}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 24px 60px}
+.hero{padding:34px 0 22px;border-bottom:1px solid var(--border)}
+.hero-eyebrow{font-family:'DM Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,5vw,64px);letter-spacing:3px;line-height:1;margin-bottom:12px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-sub{font-size:14px;color:var(--muted);max-width:620px;line-height:1.6}
+.hero-sub strong{color:var(--accent2)}
+.meta-line{font-family:'DM Mono',monospace;font-size:11.5px;letter-spacing:.6px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+.meta-line .dot{color:var(--accent)}
+.meta-line .lbl{color:rgba(255,255,255,.38)}
+.disclaimer{font-size:11px;color:var(--muted);line-height:1.6;margin-top:34px;border-top:1px solid var(--border);padding-top:18px}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin:24px 0 6px}
+@media(max-width:760px){.stats-row{grid-template-columns:repeat(2,1fr)}}
+.stat-cell{background:var(--surface);padding:16px 18px}
+.stat-label{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
+.stat-value{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:1px}
+.stat-sub{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.5}
+.rule{background:var(--surface2);border:1px solid var(--border);border-left:3px solid var(--accent3);border-radius:8px;padding:13px 16px;margin:16px 0 10px;font-size:14px;line-height:1.65;color:var(--text)}
+.rule b{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--accent3);display:block;margin-bottom:5px}
+.err{color:var(--accent);font-family:'DM Mono',monospace;font-size:12px;padding:14px 0}
+
+/* ── RAIN BOARD ── */
+.rb-toggle{display:flex;gap:8px;margin:22px 0 14px}
+.rb-tab{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 18px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;font-family:'Instrument Sans',sans-serif}
+.rb-tab.on{background:rgba(255,77,28,.14);border-color:var(--accent);color:var(--text)}
+.rb-scroll{overflow-x:auto;border:1px solid var(--border);border-radius:12px;background:var(--surface)}
+table.rb{width:100%;border-collapse:collapse;font-size:13.5px;min-width:860px}
+.rb th{font-family:'DM Mono',monospace;font-size:10.5px;letter-spacing:1.2px;text-align:left;color:var(--accent2);padding:12px 14px;border-bottom:1px solid var(--border);white-space:nowrap}
+.rb th.r,.rb td.r{text-align:right}
+.rb td{padding:11px 14px;border-bottom:1px solid var(--border);vertical-align:middle}
+.rb tr:last-child td{border-bottom:none}
+.rb .city{font-weight:600;font-size:14.5px}
+.rb .suf{font-family:'DM Mono',monospace;font-size:10.5px;color:var(--muted);margin-left:6px}
+.rb .cli{font-family:'DM Mono',monospace;font-size:12.5px}
+.rb .src{display:block;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1px;color:var(--muted);margin-top:2px}
+.rb .num{font-family:'DM Mono',monospace;font-size:13px;white-space:nowrap}
+.rb .sub2{font-size:11px;color:var(--muted);display:block;margin-top:1px}
+.rb .yes{font-family:'Bebas Neue',sans-serif;font-size:21px;letter-spacing:.5px}
+.pill{display:inline-block;font-family:'DM Mono',monospace;font-size:9.5px;letter-spacing:1px;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.pill.ok{color:#4fe3c1;border:1px solid rgba(0,212,170,.45);background:rgba(0,212,170,.10)}
+.pill.warn{color:#ffcf7d;border:1px solid rgba(255,179,64,.45);background:rgba(255,179,64,.10)}
+.pill.dead{color:var(--muted);border:1px solid var(--border);background:rgba(255,255,255,.03)}
+.rb-specials{margin-top:16px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 18px;font-size:13.5px;line-height:1.7}
+.rb-specials .lbl{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--accent2);display:block;margin-bottom:4px}
+.rb-specials a{color:var(--accent3);text-decoration:none}
+.rb-rules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+@media(max-width:900px){.rb-rules{grid-template-columns:1fr}}
+.rb-rules .rule{margin:0}
+.rb-foot{margin-top:22px;font-family:'DM Mono',monospace;font-size:10.5px;color:var(--muted);line-height:1.8}
+.rb-state{font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);line-height:1.7;padding:26px 10px;text-align:center}
+</style></head><body>
+<nav>
+  <div class="nav-logo"><img class="nav-mark" src="/favicon.svg" alt="HighTempToday — The Peak"> <span>HIGH</span>TEMP<span style="color:var(--muted)">TODAY</span></div>
+  <ul class="nav-links"><li><a href="index.html">Dashboard</a></li><li><a href="index.html">Markets</a></li><li><a href="blog.html">Blog</a></li><li><a href="guide.html">Guide</a></li><li><a href="fees.html">Tools</a></li><li><a href="climate-record.html">Climate Record</a></li><li><a href="rain.html" class="active">Rain</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+  <div class="nav-right"><div class="badge-live"><div class="dot-live"></div> LIVE</div><button class="btn-pro" onclick="location.href='pro.html'">Pro</button></div>
+</nav>
+<div class="wrap">
+  <div class="hero">
+    <div class="hero-eyebrow">// Precipitation Intel — Live</div>
+    <h1>THE <em>RAIN</em> BOARD</h1>
+    <p class="hero-sub">Every Kalshi daily rain market on one board — the price, the models, and what the station has actually recorded. Each market is a simple binary: <strong>if the day's official total at the city's station is over 0.00", YES wins — and a trace counts as NO.</strong> One measurable hundredth of an inch settles it.</p>
+    <div class="meta-line"><span><span class="lbl">DATA</span> Kalshi KXRAIN · IEM ASOS · Open-Meteo</span><span class="dot">·</span><span><span class="lbl">CADENCE</span> Every 30 minutes</span><span class="dot">·</span><span>Observed is a live tell — the published daily total settles</span></div>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-cell"><div class="stat-label">Cities Tracked</div><div class="stat-value" id="rbStatCities">—</div><div class="stat-sub">Every city in Kalshi's daily rain series</div></div>
+    <div class="stat-cell"><div class="stat-label">Rained So Far</div><div class="stat-value" id="rbStatRained">—</div><div class="stat-sub">Measurable precip recorded at the station today</div></div>
+    <div class="stat-cell"><div class="stat-label">On Trace Watch</div><div class="stat-value" id="rbStatTrace">—</div><div class="stat-sub">A trace has printed — still grading NO</div></div>
+    <div class="stat-cell"><div class="stat-label">Contracts · 24h</div><div class="stat-value" id="rbStatVol">—</div><div class="stat-sub">Across all 38 rain markets today</div></div>
+  </div>
+
+  <div class="rb-toggle">
+    <button class="rb-tab on" id="rbTabToday">Today</button>
+    <button class="rb-tab" id="rbTabTomorrow">Tomorrow</button>
+  </div>
+  <div class="rb-scroll"><table class="rb">
+    <thead><tr><th>City</th><th>Station &amp; Source</th><th class="r">Observed So Far</th><th class="r">Model Consensus</th><th class="r">Market YES</th><th>Status</th></tr></thead>
+    <tbody id="rbBody"><tr><td colspan="6"><div class="rb-state">Loading the rain board…</div></td></tr></tbody>
+  </table></div>
+  <div id="rbSpecials"></div>
+
+  <div class="rb-rules">
+    <div class="rule"><b>RULE 01 // TRACE = ZERO</b>A trace (T) is rain you can see on the gauge — and it grades NO. The market needs a measurable hundredth of an inch, 0.01", in the official daily total. Anything less pays the NO side.</div>
+    <div class="rule"><b>RULE 02 // SETTLEMENT AUTHORITY</b>These markets settle on The Weather Company's published value for the named station — the same number that appears in the daily climate report. Your backyard gauge, radar estimates, and the airport's hourly reports don't settle it; the published total does.</div>
+    <div class="rule"><b>RULE 03 // LST CLOCK WINDOW</b>The climate day runs on local standard time, all year. In summer that's an hour behind the clock on your wall — the rain day closes at 1 AM daylight time, not midnight. Rain that falls in that hour belongs to the day before.</div>
+  </div>
+
+  <div class="rb-foot" id="rbFoot"></div>
+  <p class="disclaimer">Market prices are Kalshi's public data. Observed accumulation is summed from each station's hourly ASOS reports and is a live tell, not the settlement; the market settles on The Weather Company's published daily total for the named station. Chicago rain settles at O'Hare (CLIORD) — not the Midway station the Chicago high-temperature market uses. Nothing on this page is financial advice.</p>
+</div>
+<script>
+(function () {
+  var DATA = null, view = "today";
+  var cents = function (v) { return v == null ? "—" : Math.round(v * 100) + "¢"; };
+  var qty = function (v) { return v == null ? "—" : Math.round(v).toLocaleString("en-US"); };
+  function statusOf(c) {
+    if (!c.obs) return { cls: "dead", label: "OBS UNAVAILABLE" };
+    if (c.obs.measurable) return { cls: "ok", label: "MEASURABLE RECORDED" };
+    if (c.obs.trace) return { cls: "warn", label: "TRACE WATCH" };
+    return { cls: "dead", label: "DRY SO FAR" };
+  }
+  function thruLocal(c) {
+    if (!c.obs || !c.obs.through) return "";
+    try { return new Intl.DateTimeFormat("en-US", { timeZone: c.tz, hour: "numeric", minute: "2-digit" }).format(new Date(c.obs.through)); }
+    catch (e) { return ""; }
+  }
+  function render() {
+    if (!DATA) return;
+    var rows = DATA.cities.slice();
+    var body = document.getElementById("rbBody");
+    if (view === "today") {
+      var rank = function (c) { return c.obs && c.obs.measurable ? 0 : (c.obs && c.obs.trace ? 1 : 2); };
+      rows.sort(function (a, b) {
+        var r = rank(a) - rank(b);
+        if (r) return r;
+        var acc = ((b.obs && b.obs.accumIn) || 0) - ((a.obs && a.obs.accumIn) || 0);
+        if (acc) return acc;
+        return (((b.today || {}).vol24) || 0) - (((a.today || {}).vol24) || 0);
+      });
+      body.innerHTML = rows.map(function (c) {
+        var t = c.today || {}, o = c.obs, m = c.models, st = statusOf(c);
+        return "<tr><td><span class='city'>" + c.city + "</span><span class='suf'>" + c.suffix + "</span></td>" +
+          "<td><span class='cli'>" + c.cli + "</span><span class='src'>THE WEATHER COMPANY</span></td>" +
+          "<td class='r'><span class='num'>" + (o ? o.accumIn.toFixed(2) + '"' : "—") + "</span>" + (o ? "<span class='sub2'>through " + thruLocal(c) + "</span>" : "") + "</td>" +
+          "<td class='r'><span class='num'>" + (m ? (m.pop != null ? Math.round(m.pop) + "%" : "—") : "—") + "</span>" + (m && m.qpf != null ? "<span class='sub2'>" + m.qpf.toFixed(2) + '" expected</span>' : "") + "</td>" +
+          "<td class='r'><span class='yes'>" + cents(t.yesAsk) + "</span><span class='sub2'>" + cents(t.yesBid) + " bid · " + qty(t.vol24) + " vol</span></td>" +
+          "<td><span class='pill " + st.cls + "'>" + st.label + "</span></td></tr>";
+      }).join("");
+    } else {
+      rows.sort(function (a, b) { return (((b.tomorrow || {}).vol24) || 0) - (((a.tomorrow || {}).vol24) || 0); });
+      body.innerHTML = rows.map(function (c) {
+        var t = c.tomorrow || {}, m = c.modelsTomorrow;
+        return "<tr><td><span class='city'>" + c.city + "</span><span class='suf'>" + c.suffix + "</span></td>" +
+          "<td><span class='cli'>" + c.cli + "</span><span class='src'>THE WEATHER COMPANY</span></td>" +
+          "<td class='r'><span class='num'>—</span></td>" +
+          "<td class='r'><span class='num'>" + (m ? (m.pop != null ? Math.round(m.pop) + "%" : "—") : "—") + "</span>" + (m && m.qpf != null ? "<span class='sub2'>" + m.qpf.toFixed(2) + '" expected</span>' : "") + "</td>" +
+          "<td class='r'><span class='yes'>" + cents(t.yesAsk) + "</span><span class='sub2'>" + cents(t.yesBid) + " bid · " + qty(t.vol24) + " vol</span></td>" +
+          "<td><span class='pill dead'>TOMORROW</span></td></tr>";
+      }).join("");
+    }
+    var cs = DATA.cities;
+    document.getElementById("rbStatCities").textContent = cs.length;
+    document.getElementById("rbStatRained").textContent = cs.filter(function (c) { return c.obs && c.obs.measurable; }).length;
+    document.getElementById("rbStatTrace").textContent = cs.filter(function (c) { return c.obs && c.obs.trace && !c.obs.measurable; }).length;
+    document.getElementById("rbStatVol").textContent = qty(cs.reduce(function (s, c) { return s + (((c.today || {}).vol24) || 0); }, 0));
+    var sp = DATA.specials || [];
+    document.getElementById("rbSpecials").innerHTML = sp.length ?
+      "<div class='rb-specials'><span class='lbl'>DATED SPECIALS — KXRAIND</span>" +
+      sp.map(function (s) {
+        return s.city + " · " + s.date + " — YES " + cents(s.yesBid) + " / " + cents(s.yesAsk) +
+          " · <a href='https://kalshi.com/markets/kxraind" + s.suffix.toLowerCase() + "/" + s.event.toLowerCase() + "' target='_blank' rel='noopener'>Market ↗</a>";
+      }).join("<br>") + "</div>" : "";
+    var gen = DATA.generated_at ? new Date(DATA.generated_at) : null;
+    document.getElementById("rbFoot").textContent = "Snapshot " + (gen ? gen.toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET" : "—") +
+      " · Sources: Kalshi public API (prices), IEM ASOS (observed), Open-Meteo GFS / ECMWF / ICON / HRRR median (consensus). Refreshes every 30 minutes.";
+  }
+  function load(url, fallback) {
+    return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(function (e) { if (fallback) return load(fallback, null); throw e; });
+  }
+  load("https://raw.githubusercontent.com/robah8705/hightemptoday/main/rain-data.json", "rain-data.json")
+    .then(function (d) { DATA = d; render(); })
+    .catch(function () {
+      document.getElementById("rbBody").innerHTML = "<tr><td colspan='6'><div class='rb-state'>The rain board is between snapshots. Check back in a few minutes.</div></td></tr>";
+    });
+  document.getElementById("rbTabToday").addEventListener("click", function () {
+    view = "today";
+    this.classList.add("on"); document.getElementById("rbTabTomorrow").classList.remove("on"); render();
+  });
+  document.getElementById("rbTabTomorrow").addEventListener("click", function () {
+    view = "tomorrow";
+    this.classList.add("on"); document.getElementById("rbTabToday").classList.remove("on"); render();
+  });
+})();
+</script>
+</body></html>

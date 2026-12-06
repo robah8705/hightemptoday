@@ -16,7 +16,7 @@
 # If $CACHED_COMMIT_REF is unset the diff errors -> nonzero -> build runs
 # (the safe direction).
 [build]
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)trader-data.json'"
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)trader-data.json' ':(exclude)rain-data.json'"
 
 [functions."watch-watcher"]
   schedule = "*/5 14-23,0-2 * * *"
