@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T05:19:10.310049+00:00",
+ "generated_at": "2026-12-06T06:10:20.029488+00:00",
  "cities": [
   {
    "suffix": "ABQ",
@@ -12,7 +12,7 @@
     "yesBid": 0.99,
     "yesAsk": 1.0,
     "last": 0.99,
-    "vol24": 4880.57
+    "vol24": 5001.46
    },
    "tomorrow": {
     "yesBid": 0.0,
@@ -31,7 +31,7 @@
     "qpf": 0.2
    },
    "modelsTomorrow": {
-    "pop": 1,
+    "pop": 2,
     "qpf": 0.0
    }
   },
@@ -44,23 +44,23 @@
    "date": "2026-12-06",
    "today": {
     "yesBid": 0.97,
-    "yesAsk": 0.99,
-    "last": 0.99,
-    "vol24": 3659.57
+    "yesAsk": 0.98,
+    "last": 0.97,
+    "vol24": 3829.77
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:52:00+00:00"
    },
    "models": {
     "pop": 98,
     "qpf": 0.63
    },
    "modelsTomorrow": {
-    "pop": 71,
+    "pop": 72,
     "qpf": 0.02
    }
   },
@@ -70,32 +70,27 @@
    "cli": "CLIAUS",
    "asos": "AUS",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.01,
-    "yesAsk": 0.02,
-    "last": 0.01,
-    "vol24": 49944.48
+    "yesBid": 0.67,
+    "yesAsk": 0.68,
+    "last": 0.68,
+    "vol24": 7682.15
    },
-   "tomorrow": {
-    "yesBid": 0.8,
-    "yesAsk": 0.81,
-    "last": 0.82,
-    "vol24": 7418.68
-   },
+   "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
-    "trace": true,
+    "trace": false,
     "measurable": false,
-    "through": "2026-12-05T23:53:00+00:00"
+    "through": null
    },
    "models": {
-    "pop": 30,
-    "qpf": 0.42
+    "pop": 88,
+    "qpf": 0.21
    },
    "modelsTomorrow": {
-    "pop": 88,
-    "qpf": 0.07
+    "pop": 0,
+    "qpf": 0.0
    }
   },
   {
@@ -106,20 +101,20 @@
    "tz": "America/New_York",
    "date": "2026-12-06",
    "today": {
-    "yesBid": 0.14,
+    "yesBid": 0.13,
     "yesAsk": 0.15,
-    "last": 0.14,
-    "vol24": 6018.58
+    "last": 0.13,
+    "vol24": 6098.5
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:54:00+00:00"
    },
    "models": {
-    "pop": 6,
+    "pop": 7,
     "qpf": 0.0
    },
    "modelsTomorrow": {
@@ -133,32 +128,27 @@
    "cli": "CLIORD",
    "asos": "ORD",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.0,
-    "yesAsk": 0.01,
-    "last": 0.01,
-    "vol24": 47112.71
-   },
-   "tomorrow": {
     "yesBid": 0.99,
     "yesAsk": 1.0,
     "last": 0.99,
     "vol24": 1229.91
    },
+   "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
-    "trace": true,
+    "trace": false,
     "measurable": false,
-    "through": "2026-12-05T23:51:00+00:00"
+    "through": null
    },
    "models": {
-    "pop": 10,
-    "qpf": 0.0
+    "pop": 100,
+    "qpf": 0.99
    },
    "modelsTomorrow": {
-    "pop": 100,
-    "qpf": 0.95
+    "pop": 3,
+    "qpf": 0.0
    }
   },
   {
@@ -172,14 +162,14 @@
     "yesBid": 0.99,
     "yesAsk": 1.0,
     "last": 0.99,
-    "vol24": 233.1
+    "vol24": 326.61
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:51:00+00:00"
    },
    "models": {
     "pop": 100,
@@ -196,32 +186,27 @@
    "cli": "CLICLL",
    "asos": "CLL",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.01,
-    "yesAsk": 0.02,
-    "last": 0.02,
-    "vol24": 79269.54
-   },
-   "tomorrow": {
-    "yesBid": 0.85,
+    "yesBid": 0.87,
     "yesAsk": 0.88,
-    "last": 0.86,
-    "vol24": 5841.33
+    "last": 0.88,
+    "vol24": 6068.33
    },
+   "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
-    "trace": true,
+    "trace": false,
     "measurable": false,
-    "through": "2026-12-05T23:53:00+00:00"
+    "through": null
    },
    "models": {
-    "pop": 63,
-    "qpf": 0.06
+    "pop": 95,
+    "qpf": 0.61
    },
    "modelsTomorrow": {
-    "pop": 95,
-    "qpf": 0.16
+    "pop": 0,
+    "qpf": 0.0
    }
   },
   {
@@ -235,18 +220,18 @@
     "yesBid": 0.99,
     "yesAsk": 1.0,
     "last": 0.99,
-    "vol24": 547.0
+    "vol24": 640.51
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:51:00+00:00"
    },
    "models": {
     "pop": 100,
-    "qpf": 2.04
+    "qpf": 1.59
    },
    "modelsTomorrow": {
     "pop": 78,
@@ -259,32 +244,27 @@
    "cli": "CLIDFW",
    "asos": "DFW",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.99,
-    "yesAsk": 1.0,
-    "last": 0.99,
-    "vol24": 62615.23
+    "yesBid": 0.71,
+    "yesAsk": 0.72,
+    "last": 0.72,
+    "vol24": 9507.96
    },
-   "tomorrow": {
-    "yesBid": 0.87,
-    "yesAsk": 0.89,
-    "last": 0.87,
-    "vol24": 8103.11
-   },
+   "tomorrow": null,
    "obs": {
-    "accumIn": 0.05,
-    "trace": true,
-    "measurable": true,
-    "through": "2026-12-05T23:53:00+00:00"
+    "accumIn": 0.0,
+    "trace": false,
+    "measurable": false,
+    "through": null
    },
    "models": {
-    "pop": 78,
-    "qpf": 0.28
+    "pop": 93,
+    "qpf": 1.6
    },
    "modelsTomorrow": {
-    "pop": 93,
-    "qpf": 0.62
+    "pop": 0,
+    "qpf": 0.0
    }
   },
   {
@@ -305,7 +285,7 @@
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:52:00+00:00"
    },
    "models": {
     "pop": 100,
@@ -327,13 +307,13 @@
     "yesBid": 0.99,
     "yesAsk": 1.0,
     "last": 0.99,
-    "vol24": 11361.47
+    "vol24": 12712.51
    },
    "tomorrow": {
     "yesBid": 0.98,
     "yesAsk": 0.99,
     "last": 0.98,
-    "vol24": 2994.1
+    "vol24": 3094.1
    },
    "obs": {
     "accumIn": 0.04,
@@ -347,7 +327,7 @@
    },
    "modelsTomorrow": {
     "pop": 100,
-    "qpf": 0.36
+    "qpf": 0.33
    }
   },
   {
@@ -360,7 +340,7 @@
    "today": {
     "yesBid": 0.98,
     "yesAsk": 0.99,
-    "last": 0.99,
+    "last": 0.98,
     "vol24": 405.54
    },
    "tomorrow": null,
@@ -368,14 +348,14 @@
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:53:00+00:00"
    },
    "models": {
     "pop": 100,
     "qpf": 0.82
    },
    "modelsTomorrow": {
-    "pop": 20,
+    "pop": 21,
     "qpf": 0.0
    }
   },
@@ -387,17 +367,17 @@
    "tz": "America/New_York",
    "date": "2026-12-06",
    "today": {
-    "yesBid": 0.9,
-    "yesAsk": 0.92,
-    "last": 0.92,
-    "vol24": 533.13
+    "yesBid": 0.91,
+    "yesAsk": 0.93,
+    "last": 0.93,
+    "vol24": 563.13
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:51:00+00:00"
    },
    "models": {
     "pop": 68,
@@ -414,32 +394,27 @@
    "cli": "CLIHOU",
    "asos": "HOU",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.99,
-    "yesAsk": 1.0,
-    "last": 0.99,
-    "vol24": 39362.52
+    "yesBid": 0.94,
+    "yesAsk": 0.95,
+    "last": 0.95,
+    "vol24": 6395.77
    },
-   "tomorrow": {
-    "yesBid": 0.96,
-    "yesAsk": 0.97,
-    "last": 0.96,
-    "vol24": 5668.21
-   },
+   "tomorrow": null,
    "obs": {
-    "accumIn": 0.21,
-    "trace": true,
-    "measurable": true,
-    "through": "2026-12-05T23:53:00+00:00"
+    "accumIn": 0.0,
+    "trace": false,
+    "measurable": false,
+    "through": null
    },
    "models": {
-    "pop": 63,
-    "qpf": 2.26
-   },
-   "modelsTomorrow": {
     "pop": 100,
     "qpf": 0.27
+   },
+   "modelsTomorrow": {
+    "pop": 0,
+    "qpf": 0.0
    }
   },
   {
@@ -460,7 +435,7 @@
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:54:00+00:00"
    },
    "models": {
     "pop": 100,
@@ -482,13 +457,13 @@
     "yesBid": 0.0,
     "yesAsk": 0.01,
     "last": 0.01,
-    "vol24": 1224.5
+    "vol24": 1084.24
    },
    "tomorrow": {
     "yesBid": 0.0,
     "yesAsk": 0.01,
     "last": 0.01,
-    "vol24": 3144.13
+    "vol24": 3237.64
    },
    "obs": {
     "accumIn": 0.0,
@@ -523,11 +498,11 @@
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:54:00+00:00"
    },
    "models": {
     "pop": 100,
-    "qpf": 1.04
+    "qpf": 1.43
    },
    "modelsTomorrow": {
     "pop": 65,
@@ -545,7 +520,7 @@
     "yesBid": 0.0,
     "yesAsk": 0.01,
     "last": 0.01,
-    "vol24": 7289.22
+    "vol24": 7226.57
    },
    "tomorrow": {
     "yesBid": 0.0,
@@ -564,7 +539,7 @@
     "qpf": 0.0
    },
    "modelsTomorrow": {
-    "pop": 1,
+    "pop": 0,
     "qpf": 0.0
    }
   },
@@ -576,20 +551,20 @@
    "tz": "America/New_York",
    "date": "2026-12-06",
    "today": {
-    "yesBid": 0.02,
+    "yesBid": 0.01,
     "yesAsk": 0.03,
-    "last": 0.03,
-    "vol24": 1646.5
+    "last": 0.02,
+    "vol24": 1722.71
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:53:00+00:00"
    },
    "models": {
-    "pop": 5,
+    "pop": 3,
     "qpf": 0.0
    },
    "modelsTomorrow": {
@@ -603,32 +578,27 @@
    "cli": "CLIMSP",
    "asos": "MSP",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.01,
-    "yesAsk": 0.02,
-    "last": 0.01,
-    "vol24": 53022.42
+    "yesBid": 0.63,
+    "yesAsk": 0.64,
+    "last": 0.63,
+    "vol24": 8526.18
    },
-   "tomorrow": {
-    "yesBid": 0.52,
-    "yesAsk": 0.53,
-    "last": 0.51,
-    "vol24": 7593.08
-   },
+   "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
-    "trace": true,
+    "trace": false,
     "measurable": false,
-    "through": "2026-12-05T23:53:00+00:00"
+    "through": null
    },
    "models": {
-    "pop": 12,
-    "qpf": 0.01
-   },
-   "modelsTomorrow": {
     "pop": 60,
     "qpf": 0.02
+   },
+   "modelsTomorrow": {
+    "pop": 0,
+    "qpf": 0.0
    }
   },
   {
@@ -637,32 +607,27 @@
    "cli": "CLIMKE",
    "asos": "MKE",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.99,
-    "yesAsk": 1.0,
-    "last": 0.99,
-    "vol24": 12187.04
-   },
-   "tomorrow": {
     "yesBid": 0.98,
     "yesAsk": 0.99,
     "last": 0.99,
-    "vol24": 639.07
+    "vol24": 746.52
    },
+   "tomorrow": null,
    "obs": {
-    "accumIn": 0.19,
-    "trace": true,
-    "measurable": true,
-    "through": "2026-12-05T23:52:00+00:00"
+    "accumIn": 0.0,
+    "trace": false,
+    "measurable": false,
+    "through": null
    },
    "models": {
-    "pop": 32,
-    "qpf": 0.05
+    "pop": 100,
+    "qpf": 0.89
    },
    "modelsTomorrow": {
-    "pop": 100,
-    "qpf": 0.81
+    "pop": 0,
+    "qpf": 0.0
    }
   },
   {
@@ -671,32 +636,27 @@
    "cli": "CLIMSY",
    "asos": "MSY",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.0,
-    "yesAsk": 0.01,
-    "last": 0.01,
-    "vol24": 51242.92
-   },
-   "tomorrow": {
     "yesBid": 0.97,
     "yesAsk": 0.99,
     "last": 0.98,
     "vol24": 3274.88
    },
+   "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": "2026-12-05T23:53:00+00:00"
+    "through": null
    },
    "models": {
-    "pop": 17,
-    "qpf": 0.02
-   },
-   "modelsTomorrow": {
     "pop": 93,
     "qpf": 0.21
+   },
+   "modelsTomorrow": {
+    "pop": 13,
+    "qpf": 0.0
    }
   },
   {
@@ -707,17 +667,17 @@
    "tz": "America/New_York",
    "date": "2026-12-06",
    "today": {
-    "yesBid": 0.78,
-    "yesAsk": 0.8,
-    "last": 0.79,
-    "vol24": 3057.33
+    "yesBid": 0.87,
+    "yesAsk": 0.88,
+    "last": 0.88,
+    "vol24": 3647.11
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:51:00+00:00"
    },
    "models": {
     "pop": 54,
@@ -734,32 +694,27 @@
    "cli": "CLIOKC",
    "asos": "OKC",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.99,
-    "yesAsk": 1.0,
-    "last": 0.99,
-    "vol24": 6092.8
+    "yesBid": 0.23,
+    "yesAsk": 0.24,
+    "last": 0.23,
+    "vol24": 11536.88
    },
-   "tomorrow": {
-    "yesBid": 0.4,
-    "yesAsk": 0.43,
-    "last": 0.42,
-    "vol24": 9494.19
-   },
+   "tomorrow": null,
    "obs": {
-    "accumIn": 0.07,
-    "trace": true,
-    "measurable": true,
-    "through": "2026-12-05T23:52:00+00:00"
+    "accumIn": 0.0,
+    "trace": false,
+    "measurable": false,
+    "through": null
    },
    "models": {
-    "pop": 100,
-    "qpf": 0.79
+    "pop": 52,
+    "qpf": 0.02
    },
    "modelsTomorrow": {
-    "pop": 44,
-    "qpf": 0.02
+    "pop": 0,
+    "qpf": 0.0
    }
   },
   {
@@ -780,7 +735,7 @@
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:53:00+00:00"
    },
    "models": {
     "pop": 6,
@@ -799,17 +754,17 @@
    "tz": "America/New_York",
    "date": "2026-12-06",
    "today": {
-    "yesBid": 0.97,
+    "yesBid": 0.96,
     "yesAsk": 0.98,
-    "last": 0.98,
-    "vol24": 984.59
+    "last": 0.97,
+    "vol24": 1021.59
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:54:00+00:00"
    },
    "models": {
     "pop": 93,
@@ -831,18 +786,18 @@
     "yesBid": 0.99,
     "yesAsk": 1.0,
     "last": 0.99,
-    "vol24": 1009.02
+    "vol24": 1109.02
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:51:00+00:00"
    },
    "models": {
     "pop": 100,
-    "qpf": 0.37
+    "qpf": 0.44
    },
    "modelsTomorrow": {
     "pop": 90,
@@ -857,20 +812,20 @@
    "tz": "America/New_York",
    "date": "2026-12-06",
    "today": {
-    "yesBid": 0.2,
-    "yesAsk": 0.21,
-    "last": 0.2,
-    "vol24": 4927.42
+    "yesBid": 0.16,
+    "yesAsk": 0.17,
+    "last": 0.16,
+    "vol24": 5173.42
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:51:00+00:00"
    },
    "models": {
-    "pop": 4,
+    "pop": 6,
     "qpf": 0.0
    },
    "modelsTomorrow": {
@@ -889,7 +844,7 @@
     "yesBid": 0.0,
     "yesAsk": 0.01,
     "last": 0.01,
-    "vol24": 1225.97
+    "vol24": 1256.83
    },
    "tomorrow": {
     "yesBid": 0.0,
@@ -918,32 +873,27 @@
    "cli": "CLISAT",
    "asos": "SAT",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.0,
-    "yesAsk": 0.01,
-    "last": 0.01,
-    "vol24": 22812.13
+    "yesBid": 0.53,
+    "yesAsk": 0.54,
+    "last": 0.52,
+    "vol24": 8106.89
    },
-   "tomorrow": {
-    "yesBid": 0.69,
-    "yesAsk": 0.72,
-    "last": 0.72,
-    "vol24": 6675.32
-   },
+   "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": "2026-12-05T23:51:00+00:00"
+    "through": null
    },
    "models": {
-    "pop": 68,
-    "qpf": 0.1
-   },
-   "modelsTomorrow": {
     "pop": 85,
     "qpf": 0.08
+   },
+   "modelsTomorrow": {
+    "pop": 0,
+    "qpf": 0.0
    }
   },
   {
@@ -954,17 +904,17 @@
    "tz": "America/Kentucky/Louisville",
    "date": "2026-12-06",
    "today": {
-    "yesBid": 0.99,
+    "yesBid": 0.98,
     "yesAsk": 1.0,
     "last": 0.99,
-    "vol24": 2306.54
+    "vol24": 2407.04
    },
    "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:56:00+00:00"
    },
    "models": {
     "pop": 100,
@@ -986,13 +936,13 @@
     "yesBid": 0.0,
     "yesAsk": 0.01,
     "last": 0.01,
-    "vol24": 13977.6
+    "vol24": 13126.62
    },
    "tomorrow": {
-    "yesBid": 0.18,
-    "yesAsk": 0.19,
-    "last": 0.18,
-    "vol24": 4225.6
+    "yesBid": 0.19,
+    "yesAsk": 0.21,
+    "last": 0.19,
+    "vol24": 4272.85
    },
    "obs": {
     "accumIn": 0.0,
@@ -1020,7 +970,7 @@
     "yesBid": 0.0,
     "yesAsk": 0.01,
     "last": 0.01,
-    "vol24": 5640.86
+    "vol24": 6047.35
    },
    "tomorrow": {
     "yesBid": 0.0,
@@ -1049,32 +999,27 @@
    "cli": "CLISGF",
    "asos": "SGF",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
-    "yesBid": 0.99,
-    "yesAsk": 1.0,
-    "last": 0.99,
-    "vol24": 3542.73
-   },
-   "tomorrow": {
     "yesBid": 0.99,
     "yesAsk": 1.0,
     "last": 0.99,
     "vol24": 29.55
    },
+   "tomorrow": null,
    "obs": {
-    "accumIn": 0.24,
-    "trace": true,
-    "measurable": true,
-    "through": "2026-12-05T23:52:00+00:00"
+    "accumIn": 0.0,
+    "trace": false,
+    "measurable": false,
+    "through": null
    },
    "models": {
-    "pop": 97,
-    "qpf": 1.15
+    "pop": 100,
+    "qpf": 0.83
    },
    "modelsTomorrow": {
-    "pop": 100,
-    "qpf": 1.42
+    "pop": 0,
+    "qpf": 0.0
    }
   },
   {
@@ -1083,32 +1028,27 @@
    "cli": "CLISTL",
    "asos": "STL",
    "tz": "America/Chicago",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "today": {
     "yesBid": 0.99,
     "yesAsk": 1.0,
     "last": 0.99,
-    "vol24": 63254.73
-   },
-   "tomorrow": {
-    "yesBid": 0.98,
-    "yesAsk": 1.0,
-    "last": 0.99,
     "vol24": 277.78
    },
+   "tomorrow": null,
    "obs": {
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": "2026-12-05T23:51:00+00:00"
+    "through": null
    },
    "models": {
-    "pop": 74,
-    "qpf": 0.07
-   },
-   "modelsTomorrow": {
     "pop": 100,
     "qpf": 0.8
+   },
+   "modelsTomorrow": {
+    "pop": 0,
+    "qpf": 0.0
    }
   },
   {
@@ -1129,7 +1069,7 @@
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:53:00+00:00"
    },
    "models": {
     "pop": 1,
@@ -1148,8 +1088,8 @@
    "tz": "America/New_York",
    "date": "2026-12-06",
    "today": {
-    "yesBid": 0.95,
-    "yesAsk": 0.97,
+    "yesBid": 0.97,
+    "yesAsk": 0.98,
     "last": 0.97,
     "vol24": 629.41
    },
@@ -1158,10 +1098,10 @@
     "accumIn": 0.0,
     "trace": false,
     "measurable": false,
-    "through": null
+    "through": "2026-12-06T05:53:00+00:00"
    },
    "models": {
-    "pop": 86,
+    "pop": 92,
     "qpf": 0.16
    },
    "modelsTomorrow": {
@@ -1180,7 +1120,7 @@
     "yesBid": 0.04,
     "yesAsk": 0.05,
     "last": 0.05,
-    "vol24": 915.83
+    "vol24": 1203.09
    },
    "tomorrow": null,
    "obs": {
@@ -1190,12 +1130,12 @@
     "through": null
    },
    "models": {
-    "pop": 8,
-    "qpf": 0.02
+    "pop": 16,
+    "qpf": 0.0
    },
    "modelsTomorrow": {
     "pop": 13,
-    "qpf": 0.0
+    "qpf": 0.01
    }
   }
  ],
